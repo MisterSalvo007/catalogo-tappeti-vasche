@@ -1,0 +1,2320 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogo Tecnico Tappeti e Vasche Baule — VW, Cupra, Seat &amp; Nissan</title>
+  <style>
+    /* Default: Sporty-Premium Dark Mode */
+    :root {
+      --bg: #0b111b;
+      --bg-grad:
+        radial-gradient(920px 360px at 8% 0%, rgba(0, 87, 184, 0.22), transparent 62%),
+        radial-gradient(760px 340px at 92% 4%, rgba(166, 94, 46, 0.20), transparent 60%),
+        #0b111b;
+      --surface: #121a28;
+      --surface-glass: rgba(18, 26, 40, 0.88);
+      --surface-sub: #182233;
+      --surface-hover: #1e2a3f;
+      --ink: #f1f5f9;
+      --ink-2: #cbd5e1;
+      --muted: #94a3b8;
+      --border: #28354a;
+      --border-soft: #1f2b3e;
+
+      /* Vivid brand accents (Dark) */
+      --vw: #4c9aff;
+      --vw-solid: #0052b4;
+      --vw-soft: rgba(0, 87, 184, 0.20);
+      --vw-line: rgba(76, 154, 255, 0.42);
+
+      --cupra: #e09662;
+      --cupra-solid: #a65e2e;
+      --cupra-soft: rgba(196, 123, 72, 0.20);
+      --cupra-line: rgba(224, 150, 98, 0.44);
+
+      --seat: #ff7159;
+      --seat-solid: #c92a2a;
+      --seat-soft: rgba(217, 72, 15, 0.20);
+      --seat-line: rgba(255, 113, 89, 0.42);
+
+      --nissan: #fb7185;
+      --nissan-solid: #c3002f;
+      --nissan-soft: rgba(195, 0, 47, 0.22);
+      --nissan-line: rgba(251, 113, 133, 0.42);
+
+      /* Callouts (Dark) */
+      --warn-bg: rgba(217, 119, 6, 0.16);
+      --warn-ink: #fcd34d;
+      --warn-line: rgba(245, 158, 11, 0.42);
+      --crit-bg: rgba(220, 38, 38, 0.15);
+      --crit-ink: #fca5a5;
+      --crit-line: rgba(248, 113, 113, 0.36);
+      --ok-bg: rgba(16, 185, 129, 0.18);
+      --ok-ink: #6ee7b7;
+      --ok-line: rgba(52, 211, 153, 0.40);
+
+      --section-mats-bg: linear-gradient(90deg, #0e2444 0%, #162235 100%);
+      --section-boot-bg: linear-gradient(90deg, #271e18 0%, #182233 100%);
+
+      --radius: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 20px 48px rgba(0, 0, 0, 0.52);
+      --transition: 170ms cubic-bezier(0.2, 0.7, 0.2, 1);
+      --max-w: 1400px;
+    }
+
+    /* Optional Light Mode */
+    body.light {
+      --bg: #f1f5f9;
+      --bg-grad:
+        radial-gradient(900px 320px at 8% 0%, rgba(0, 87, 184, 0.08), transparent 60%),
+        radial-gradient(760px 300px at 92% 4%, rgba(166, 94, 46, 0.08), transparent 60%),
+        #f1f5f9;
+      --surface: #ffffff;
+      --surface-glass: rgba(255, 255, 255, 0.92);
+      --surface-sub: #f6f8fb;
+      --surface-hover: #eef2f7;
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --muted: #64748b;
+      --border: #d5dde8;
+      --border-soft: #e6ecf4;
+
+      --vw: #004691;
+      --vw-soft: #e8f1fb;
+      --vw-line: #b6d0ee;
+
+      --cupra: #9a5828;
+      --cupra-soft: #f7efe8;
+      --cupra-line: #e2c5ae;
+
+      --seat: #b91c1c;
+      --seat-soft: #fdf0f0;
+      --seat-line: #f0c2c2;
+
+      --nissan: #c3002f;
+      --nissan-soft: #f8eef1;
+      --nissan-line: #e7c2cc;
+
+      --warn-bg: #fffbeb;
+      --warn-ink: #92400e;
+      --warn-line: #fcd34d;
+      --crit-bg: #fef2f2;
+      --crit-ink: #991b1b;
+      --crit-line: #fecaca;
+      --ok-bg: #ecfdf5;
+      --ok-ink: #065f46;
+      --ok-line: #a7f3d0;
+
+      --section-mats-bg: linear-gradient(90deg, #001e50 0%, #102a52 100%);
+      --section-boot-bg: linear-gradient(90deg, #2d2118 0%, #1e293b 100%);
+
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.07);
+      --shadow-md: 0 18px 42px rgba(15, 23, 42, 0.20);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-grad);
+      background-attachment: fixed;
+      color: var(--ink);
+      font-size: 13.5px;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+      transition: background 200ms ease, color 200ms ease;
+    }
+
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid var(--vw);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Sporty-premium sticky topbar */
+    .topbar {
+      background: var(--surface-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 66px;
+      padding: 9px 0;
+      flex-wrap: wrap;
+    }
+
+    .title-block {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-emblems {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .emblem-pill {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+    .emblem-pill.vw { background: linear-gradient(145deg, #003380, #001a44); border-color: rgba(76, 154, 255, 0.55); }
+    .emblem-pill.cupra { background: linear-gradient(145deg, #2e221b, #17110d); border-color: rgba(224, 150, 98, 0.55); }
+    .emblem-pill.seat { background: linear-gradient(145deg, #c92a2a, #8a1c1c); border-color: rgba(255, 138, 101, 0.55); }
+    .emblem-pill.nissan { background: linear-gradient(145deg, #2a3646, #141b24); border-color: rgba(251, 113, 133, 0.58); }
+
+    .app-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    .app-sub {
+      margin: 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .disclaimer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      color: var(--warn-ink);
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .theme-toggle {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-sub);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .theme-toggle:hover {
+      background: var(--surface-hover);
+      border-color: var(--vw);
+      transform: translateY(-1px);
+    }
+
+    /* Search Console */
+    .console-wrap {
+      padding: 18px 0 12px;
+    }
+
+    .console-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .mode-tabs {
+      display: flex;
+      background: var(--surface-sub);
+      border-bottom: 1px solid var(--border);
+      padding: 6px 12px 0;
+      gap: 6px;
+      overflow-x: auto;
+    }
+
+    .mode-tab {
+      border: none;
+      background: transparent;
+      padding: 11px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      border-bottom: 2.5px solid transparent;
+      border-radius: 10px 10px 0 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: color var(--transition), background var(--transition), border-color var(--transition);
+    }
+
+    .mode-tab:hover {
+      color: var(--ink);
+      background: var(--surface-hover);
+    }
+    .mode-tab.active {
+      color: var(--vw);
+      border-bottom-color: var(--vw);
+      background: var(--surface);
+    }
+
+    .console-body {
+      padding: 16px 18px;
+    }
+
+    .mode-pane[hidden] { display: none; }
+
+    /* Mode 1: Guided step-by-step */
+    .step-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+      gap: 12px;
+      align-items: end;
+    }
+
+    .field label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-2);
+      margin-bottom: 5px;
+    }
+
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--vw-solid);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .control {
+      width: 100%;
+      height: 41px;
+      padding: 0 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-sub);
+      font-size: 13px;
+      color: var(--ink);
+      transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
+    }
+
+    .control:focus {
+      border-color: var(--vw);
+      background: var(--surface);
+      box-shadow: 0 0 0 3px var(--vw-soft);
+      outline: none;
+    }
+
+    .control:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    .btn {
+      height: 41px;
+      padding: 0 15px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-sub);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--muted);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0057b8, #003e88);
+      border-color: #0057b8;
+      color: #fff;
+    }
+    .btn-primary:hover {
+      filter: brightness(1.1);
+      border-color: #3b8ef3;
+    }
+
+    .vehicle-note {
+      margin-top: 12px;
+      padding: 10px 13px;
+      border-radius: 9px;
+      background: var(--surface-sub);
+      border: 1px solid var(--border-soft);
+      font-size: 12.2px;
+      color: var(--ink-2);
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    /* Mode 2: VIN + Direct code search */
+    .vin-code-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+    }
+
+    .subbox {
+      background: var(--surface-sub);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+
+    .subbox-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .subbox-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-2);
+      margin: 0;
+    }
+
+    .vin-counter {
+      font-size: 11px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .vin-counter.valid { background: var(--ok-bg); color: var(--ok-ink); border-color: var(--ok-line); }
+    .vin-counter.invalid { background: var(--crit-bg); color: var(--crit-ink); border-color: var(--crit-line); }
+
+    .inline-form { display: flex; gap: 8px; }
+
+    .vin-input {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-size: 13px;
+    }
+
+    .vin-msg {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 6px;
+      min-height: 16px;
+    }
+    .vin-msg.ok { color: var(--ok-ink); font-weight: 600; }
+    .vin-msg.err { color: var(--crit-ink); font-weight: 600; }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 9px;
+      align-items: center;
+    }
+
+    .chip-label { font-size: 11px; color: var(--muted); font-weight: 600; margin-right: 2px; }
+
+    .sample-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11.2px;
+      font-weight: 600;
+      color: var(--ink-2);
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+    }
+    .sample-chip:hover { color: var(--ink); background: var(--surface-hover); }
+    .sample-chip.vw:hover { border-color: var(--vw); color: var(--vw); }
+    .sample-chip.cupra:hover { border-color: var(--cupra); color: var(--cupra); }
+    .sample-chip.seat:hover { border-color: var(--seat); color: var(--seat); }
+    .sample-chip.nissan:hover { border-color: var(--nissan); color: var(--nissan); }
+
+    .vin-result-box {
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--vw);
+    }
+    .vin-result-box.cupra { border-left-color: var(--cupra); }
+    .vin-result-box.seat { border-left-color: var(--seat); }
+    .vin-result-box.nissan { border-left-color: var(--nissan); }
+    .vin-result-box.warn { border-left-color: #f59e0b; }
+
+    .vin-meta-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .vin-meta {
+      background: var(--surface-sub);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .vin-meta span { display: block; font-size: 10px; color: var(--muted); text-transform: uppercase; }
+    .vin-meta strong { font-size: 12px; color: var(--ink); }
+
+    .disambig-row {
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      border-radius: 8px;
+      font-size: 11.5px;
+      color: var(--warn-ink);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .disambig-btn {
+      border: 1px solid var(--warn-line);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .disambig-btn.active, .disambig-btn:hover {
+      background: var(--cupra-solid);
+      border-color: var(--cupra-solid);
+      color: #fff;
+    }
+
+    /* Results Toolbar */
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 14px 0 12px;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .count-summary { font-size: 13.5px; color: var(--ink-2); }
+    .count-summary strong { color: var(--ink); font-size: 15px; }
+
+    .active-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+    .active-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+    .active-chip button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 0;
+      line-height: 1;
+      font-size: 14px;
+    }
+
+    .toolbar-right { display: flex; align-items: center; gap: 8px; }
+
+    .view-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      border: none;
+      background: transparent;
+      padding: 7px 13px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background var(--transition), color var(--transition);
+    }
+    .view-btn.active {
+      background: var(--vw-solid);
+      color: #fff;
+    }
+
+    /* Section Headers (Tappeti Abitacolo / Vasche Baule) */
+    .catalog-section { margin-bottom: 22px; }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      background: var(--section-mats-bg);
+      color: #f8fafc;
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+      border: 1px solid var(--border);
+      border-bottom: none;
+    }
+
+    .section-head.boot {
+      background: var(--section-boot-bg);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+
+    /* Table View */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    table.parts-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 980px;
+      font-size: 12.6px;
+    }
+
+    table.parts-table th {
+      text-align: left;
+      padding: 10px 12px;
+      background: var(--surface-sub);
+      border-bottom: 1px solid var(--border);
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    table.parts-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+      color: var(--ink-2);
+    }
+
+    table.parts-table tbody tr {
+      cursor: pointer;
+      transition: background 120ms ease;
+    }
+    table.parts-table tbody tr:hover { background: var(--surface-hover); }
+    table.parts-table tbody tr:last-child td { border-bottom: none; }
+
+    tr.brand-row-vw td:first-child { border-left: 3.5px solid var(--vw); }
+    tr.brand-row-cupra td:first-child { border-left: 3.5px solid var(--cupra); }
+    tr.brand-row-seat td:first-child { border-left: 3.5px solid var(--seat); }
+    tr.brand-row-nissan td:first-child { border-left: 3.5px solid var(--nissan); }
+
+    .code-cell { white-space: nowrap; }
+
+    .oem-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.2px;
+      font-weight: 700;
+      color: var(--ink);
+      display: block;
+    }
+
+    .btn-copy-code {
+      margin-top: 5px;
+      border: 1px solid var(--border);
+      background: var(--surface-sub);
+      color: var(--ink-2);
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 10.8px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+    }
+    .btn-copy-code:hover {
+      border-color: var(--vw);
+      background: var(--vw-soft);
+      color: var(--vw);
+    }
+    .btn-copy-code.copied {
+      border-color: var(--ok-line);
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2.5px 7.5px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.3;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .badge-vw { background: var(--vw-soft); color: var(--vw); border-color: var(--vw-line); }
+    .badge-cupra { background: var(--cupra-soft); color: var(--cupra); border-color: var(--cupra-line); }
+    .badge-seat { background: var(--seat-soft); color: var(--seat); border-color: var(--seat-line); }
+    .badge-nissan { background: var(--nissan-soft); color: var(--nissan); border-color: var(--nissan-line); }
+    .badge-neutral { background: var(--surface-sub); color: var(--ink-2); border-color: var(--border); }
+    .badge-platform { background: var(--surface-sub); color: var(--ink); border-color: var(--border); font-family: ui-monospace, Menlo, monospace; font-size: 10px; border-radius: 5px; }
+
+    .crit-note {
+      display: block;
+      color: var(--crit-ink);
+      background: var(--crit-bg);
+      border: 1px solid var(--crit-line);
+      border-radius: 7px;
+      padding: 4px 8px;
+      font-size: 11.2px;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    /* Card View — rounded sporty-premium with crisp SVGs */
+    .cards-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+      padding: 14px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .part-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-sub);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+    .part-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+    .part-card.vw { border-top: 3px solid var(--vw); }
+    .part-card.vw:hover { border-color: var(--vw); }
+    .part-card.cupra { border-top: 3px solid var(--cupra); }
+    .part-card.cupra:hover { border-color: var(--cupra); }
+    .part-card.seat { border-top: 3px solid var(--seat); }
+    .part-card.seat:hover { border-color: var(--seat); }
+    .part-card.nissan { border-top: 3px solid var(--nissan); }
+    .part-card.nissan:hover { border-color: var(--nissan); }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card-svg-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+    }
+
+    .card-svg-strip svg {
+      width: 118px;
+      height: 62px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
+    }
+
+    .card-specs-mini {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 10px;
+      font-size: 11.6px;
+    }
+    .card-specs-mini span { display: block; font-size: 10px; color: var(--muted); text-transform: uppercase; }
+    .card-specs-mini strong { display: block; color: var(--ink); font-weight: 600; }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+    .empty-state h3 { margin: 0 0 6px; font-size: 16px; color: var(--ink); }
+    .empty-state p { margin: 0 0 14px; }
+
+    /* Technical Detail Modal */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 14, 0.68);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 60;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 160ms ease;
+    }
+    .overlay.open { opacity: 1; pointer-events: auto; }
+
+    .modal {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -48%) scale(0.97);
+      width: min(820px, calc(100vw - 24px));
+      max-height: calc(100vh - 28px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      z-index: 70;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .modal.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .modal-head {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+      z-index: 2;
+    }
+
+    .modal-title {
+      margin: 7px 0 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .modal-body {
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
+      gap: 18px;
+    }
+
+    .modal-preview {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface-sub);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .modal-preview svg {
+      width: 100%;
+      max-width: 240px;
+      height: 132px;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.30));
+    }
+
+    .code-banner {
+      width: 100%;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .code-banner small { display: block; font-size: 10px; color: var(--muted); text-transform: uppercase; }
+    .code-banner strong { font-family: ui-monospace, Menlo, monospace; font-size: 14px; color: var(--ink); }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.8px;
+    }
+    .spec-table th, .spec-table td {
+      padding: 8px 8px;
+      border-bottom: 1px solid var(--border-soft);
+      text-align: left;
+      vertical-align: top;
+    }
+    .spec-table th { width: 40%; color: var(--muted); font-weight: 600; font-size: 12px; }
+    .spec-table td { color: var(--ink); font-weight: 600; }
+    .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: none; }
+
+    .modal-warn {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      color: var(--warn-ink);
+      font-size: 11.8px;
+    }
+
+    .modal-foot {
+      padding: 13px 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      background: var(--surface-sub);
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 15px 0;
+      font-size: 11.6px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translate(-50%, 14px);
+      background: var(--vw-solid);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 160ms ease, transform 160ms ease;
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 1120px) {
+      .step-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .step-grid .reset-col { grid-column: 1 / -1; justify-self: start; }
+      .cards-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .vin-code-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 720px) {
+      .modal-body { grid-template-columns: 1fr; }
+      .vin-meta-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cards-wrap { grid-template-columns: 1fr; }
+      .disclaimer-pill { font-size: 11px; }
+    }
+
+    @media (max-width: 560px) {
+      .step-grid { grid-template-columns: 1fr; }
+      .inline-form { flex-wrap: wrap; }
+      .inline-form .btn-primary { flex: 1; }
+    }
+  
+    .ver-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      margin-top: 4px;
+    }
+    .ver-badge.ok {
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.36);
+    }
+    .ver-badge.warn {
+      background: rgba(245, 158, 11, 0.14);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.34);
+    }
+    body.light .ver-badge.ok {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #a7f3d0;
+    }
+    body.light .ver-badge.warn {
+      background: #fffbeb;
+      color: #b45309;
+      border-color: #fde68a;
+    }
+    .btn-copy-code[disabled] { opacity: 0.35; cursor: not-allowed; }
+    .source-link { color: #60a5fa; text-decoration: none; font-weight: 600; }
+    .source-link:hover { text-decoration: underline; }
+    body.light .source-link { color: #1d4ed8; }
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="title-block">
+        <div class="brand-emblems" aria-hidden="true">
+          <span class="emblem-pill vw">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9ec5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5"/>
+              <path d="M7.2 7.2L11 14.5l1-2 1 2 3.8-7.3"/>
+              <path d="M6.2 10.6L11 18.2l1-1.9 1 1.9 4.8-7.6"/>
+            </svg>
+          </span>
+          <span class="emblem-pill cupra">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#e09662" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5L12 18.5l5.5-12"/>
+              <path d="M4.5 11.5L12 15.2l7.5-3.7"/>
+              <path d="M9 5.5l3 2.5 3-2.5"/>
+            </svg>
+          </span>
+          <span class="emblem-pill seat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffe4dc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 6.5H9.5c-2 0-3 1.2-3 2.5 0 1.5 1.2 2.3 3.2 2.7l4.6 1c2 .4 3.2 1.2 3.2 2.8 0 1.6-1.3 2.8-3.4 2.8H7"/>
+              <path d="M5.5 12h13" stroke-width="1.3" opacity="0.6"/>
+            </svg>
+          </span>
+          <span class="emblem-pill nissan">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#e5edf7" stroke-width="1.7" stroke-linecap="round">
+              <circle cx="12" cy="12" r="8.2" stroke="#c3002f"/>
+              <rect x="2.8" y="9.8" width="18.4" height="4.4" rx="1.6" fill="#1c2633" stroke="#e5edf7" stroke-width="1.3"/>
+              <text x="12" y="13.2" text-anchor="middle" fill="#e5edf7" font-size="3.9" font-weight="800" stroke="none" font-family="sans-serif" letter-spacing="0.4">NISSAN</text>
+            </svg>
+          </span>
+        </div>
+        <div>
+          <h1 class="app-title">Catalogo Tecnico Tappeti e Vasche Baule</h1>
+          <p class="app-sub">VW, Cupra, Seat &amp; Nissan — Consultazione rapida banco ricambi</p>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="disclaimer-pill" title="Avviso sui codici di riferimento">
+          <span>⚠</span>
+          <span>79/105 verificati OEM (36/45 tappeti • 43/60 vasche)</span>
+        </div>
+        <button type="button" class="theme-toggle" id="themeToggleBtn" aria-label="Cambia tema chiaro o scuro" title="Passa a modalità chiara / scura">
+          <span id="themeIcon" aria-hidden="true">☀️</span>
+          <span id="themeLabel">Chiaro</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 2-Mode Search Console -->
+    <section class="console-wrap" aria-label="Console di ricerca">
+      <div class="console-card">
+        <div class="mode-tabs" role="tablist" aria-label="Modalità di ricerca">
+          <button type="button" class="mode-tab active" role="tab" id="tabVehicle" aria-selected="true" aria-controls="paneVehicle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14M6 12l2-5h8l2 5M4 17v-3a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/></svg>
+            Selezione veicolo
+          </button>
+          <button type="button" class="mode-tab" role="tab" id="tabVin" aria-selected="false" aria-controls="paneVin">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+            Ricerca per Telaio (VIN) o Codice
+          </button>
+        </div>
+
+        <div class="console-body">
+          <!-- Mode 1: Guided step-by-step vehicle selectors -->
+          <div class="mode-pane" id="paneVehicle" role="tabpanel" aria-labelledby="tabVehicle">
+            <div class="step-grid">
+              <div class="field">
+                <label for="brandSelect"><span class="step-num">1</span> Marca</label>
+                <select id="brandSelect" class="control">
+                  <option value="Tutti">Tutte le marche (4)</option>
+                  <option value="Volkswagen">Volkswagen</option>
+                  <option value="Cupra">Cupra</option>
+                  <option value="Seat">Seat</option>
+                  <option value="Nissan">Nissan</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="modelSelect"><span class="step-num">2</span> Modello</label>
+                <select id="modelSelect" class="control"></select>
+              </div>
+
+              <div class="field">
+                <label for="genSelect"><span class="step-num">3</span> Generazione / Anni</label>
+                <select id="genSelect" class="control"></select>
+              </div>
+
+              <div class="field">
+                <label for="variantSelect"><span class="step-num">4</span> Variante / Baule</label>
+                <select id="variantSelect" class="control"></select>
+              </div>
+
+              <div class="reset-col">
+                <button type="button" class="btn" id="resetVehicleBtn" title="Azzera tutti i filtri">Azzera</button>
+              </div>
+            </div>
+
+            <div class="vehicle-note" id="vehicleNote">
+              <span>ℹ</span>
+              <span>Seleziona i passaggi <strong>1 → 4</strong> per isolare rapidamente i codici compatibili suddivisi tra <strong>Tappeti Abitacolo</strong> e <strong>Vasche Baule</strong>.</span>
+            </div>
+          </div>
+
+          <!-- Mode 2: VIN Decoder & Direct Code Search -->
+          <div class="mode-pane" id="paneVin" role="tabpanel" aria-labelledby="tabVin" hidden>
+            <div class="vin-code-grid">
+              <div class="subbox">
+                <div class="subbox-head">
+                  <h2 class="subbox-title">Decodifica Numero di Telaio (VIN — ISO 3779)</h2>
+                  <span class="vin-counter" id="vinCounter">0/17</span>
+                </div>
+                <form id="vinForm" autocomplete="off">
+                  <div class="inline-form">
+                    <input type="text" id="vinInput" class="control vin-input" maxlength="17" placeholder="Es. WVWZZZCDZPW091244" aria-label="Numero di telaio VIN 17 caratteri">
+                    <button type="submit" class="btn btn-primary">Decodifica</button>
+                    <button type="button" class="btn" id="vinClearBtn" aria-label="Pulisci telaio">×</button>
+                  </div>
+                </form>
+                <div class="vin-msg" id="vinMsg">Inserisci 17 caratteri alfanumerici (escluse lettere I, O, Q).</div>
+
+                <div class="chip-row">
+                  <span class="chip-label">Test rapidi:</span>
+                  <button type="button" class="sample-chip vw" data-vin="WVWZZZCDZPW091244">VW Golf 8 Variant</button>
+                  <button type="button" class="sample-chip vw" data-vin="WVGZZZADZPW089412">VW Tiguan eHybrid</button>
+                  <button type="button" class="sample-chip vw" data-vin="WVWZZZEDZRW011209">VW ID.7</button>
+                  <button type="button" class="sample-chip cupra" data-vin="VSSZZZKMZPR023190">Cupra Formentor PHEV</button>
+                  <button type="button" class="sample-chip cupra" data-vin="VSSZZZK1ZRP008745">Cupra Born</button>
+                  <button type="button" class="sample-chip seat" data-vin="VSSZZZKLZPR019284">Seat Leon e-HYBRID</button>
+                  <button type="button" class="sample-chip seat" data-vin="VSSZZZKJZNR052103">Seat Arona</button>
+                  <button type="button" class="sample-chip nissan" data-vin="SJNTAAJ12U1048291">Nissan Qashqai e-POWER</button>
+                  <button type="button" class="sample-chip nissan" data-vin="JN1BAFE00U0019342">Nissan Ariya</button>
+                </div>
+
+                <div id="vinResultWrap" hidden></div>
+              </div>
+
+              <div class="subbox">
+                <div class="subbox-head">
+                  <h2 class="subbox-title">Ricerca diretta per Codice o Parola chiave</h2>
+                </div>
+                <div class="inline-form">
+                  <input type="text" id="codeInput" class="control" placeholder="Es. 5H1, KE965, J12, 7 posti, eHybrid, clip ovali..." aria-label="Cerca per codice riferimento o parola chiave">
+                  <button type="button" class="btn" id="codeClearBtn">Pulisci</button>
+                </div>
+                <div class="vin-msg">Filtra istantaneamente su codice indicativo, piattaforma (es. 5G, CD, 5F, KL, J11, J12, T33), fissaggio, materiale o note critiche.</div>
+                <div class="vehicle-note" style="margin-top:8px;">
+                  <span>⚠</span>
+                  <span>La decodifica VIN locale usa prefissi WMI/ISO 3779 (es. <code>WVW/WVG</code>, <code>VSS</code> condiviso Seat/Cupra, <code>SJN/JN1/VSK/VNV</code> Nissan) e non sostituisce la verifica PR-code su ETKA / portale ricambi ufficiale.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Toolbar -->
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <div class="count-summary" id="countSummary"></div>
+        <div class="active-chips" id="activeChips"></div>
+      </div>
+
+      <div class="toolbar-right">
+        <select id="typeFilterSelect" class="control" style="height:34px;font-size:12px;width:auto;" aria-label="Filtra tipologia">
+          <option value="Tutti">Tutte le tipologie</option>
+          <option value="Tappeti in gomma">Tappeti in gomma</option>
+          <option value="Tappeti in tessuto-velour">Tappeti in tessuto-velour</option>
+          <option value="Vasca baule in gomma">Vasca baule in gomma</option>
+          <option value="Vasca baule termoformata">Vasca baule termoformata</option>
+          <option value="Vasca baule reversibile">Vasca baule reversibile</option>
+        </select>
+
+        <div class="view-toggle" role="group" aria-label="Modalità visualizzazione">
+          <button type="button" class="view-btn active" id="viewTableBtn" data-view="table">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+            Tabella
+          </button>
+          <button type="button" class="view-btn" id="viewCardsBtn" data-view="cards">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            Schede
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Split Results: Tappeti Abitacolo / Vasche Baule -->
+    <div id="resultsContainer"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Catalogo Tecnico Ricambi — VW, Cupra, Seat &amp; Nissan (versione autonoma offline)</span>
+      <span>I codici di riferimento sono <strong>indicativi / di esempio</strong>: verificare sempre PR-code / telaio su ETKA o catalogo ufficiale del costruttore.</span>
+    </div>
+  </footer>
+
+  <!-- Technical Detail Modal -->
+  <div class="overlay" id="overlay"></div>
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <div>
+        <div id="modalBadges" style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;"></div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+      </div>
+      <button type="button" class="btn" id="closeModalBtn" style="height:32px;padding:0 10px;" aria-label="Chiudi scheda">Chiudi ×</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-preview">
+        <div id="modalSvg" style="width:100%;display:grid;place-items:center;"></div>
+        <div class="code-banner">
+          <div>
+            <small>Codice riferimento (esempio)</small>
+            <strong id="modalCode"></strong>
+          </div>
+          <button type="button" class="btn btn-primary" id="modalCopyBtn" style="height:32px;padding:0 12px;font-size:12px;">Copia codice</button>
+        </div>
+        <div id="modalCritWrap" style="width:100%;"></div>
+      </div>
+      <div>
+        <table class="spec-table" id="modalSpecTable"></table>
+        <div class="modal-warn">
+          <strong>Nota banco ricambi:</strong> il codice indicato è <em>indicativo / di esempio</em> (non rappresenta giacenza né listino ufficiale). Prima dell'ordine verificare sempre i codici PR / varianti di allestimento tramite numero di telaio su ETKA (VW/Cupra/Seat) o catalogo ufficiale Nissan.
+        </div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button type="button" class="btn" id="modalCloseFoot">Chiudi finestra</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ============================================================
+      // MODEL & GENERATION REGISTRY (29 modelli, copre tutte le req.)
+      // ============================================================
+      const MODELS = [
+        // Volkswagen
+        { brand: 'Volkswagen', name: 'Golf 6', gens: [{ code: '5K', label: 'Mk6 (5K) • 2009–2013', from: 2009, to: 2013, vinCodes: ['1K', '5K'], note: 'Verificare tipo clip pavimento: tonde (dal 2010) vs ovali (prime serie 2009).' }] },
+        { brand: 'Volkswagen', name: 'Golf 7', gens: [{ code: '5G', label: 'Mk7 / Mk7.5 (5G) • 2013–2020', from: 2013, to: 2020, vinCodes: ['AU', '5G'], note: 'La Variant (5G9) ha baule più lungo; GTE presenta pianale rialzato per batteria HV.' }] },
+        { brand: 'Volkswagen', name: 'Golf 8', gens: [{ code: 'CD', label: 'Mk8 / Mk8.5 (CD) • 2020–2026', from: 2020, to: 2026, vinCodes: ['CD'], note: 'Prefisso CD condiviso tra Berlina, Variant, eHybrid/GTE e GTI/R: verificare sempre carrozzeria e piano baule.' }] },
+        { brand: 'Volkswagen', name: 'Polo', gens: [{ code: 'AW', label: '6ª gen. (AW) • 2018–2026', from: 2018, to: 2026, vinCodes: ['AW'], note: 'Altezza baule variabile tra versione con kit riparazione e ruotino di scorta; non compatibile CNG/TGI.' }] },
+        { brand: 'Volkswagen', name: 'T-Roc', gens: [{ code: 'A1', label: 'A11 / D11 • 2018–2026', from: 2018, to: 2026, vinCodes: ['A1', 'D1'], note: '4Motion leggermente meno profondo; Cabriolet ha tappeti posteriori e vasca specifici.' }] },
+        { brand: 'Volkswagen', name: 'T-Cross', gens: [{ code: 'C1', label: 'C11 • 2019–2026', from: 2019, to: 2026, vinCodes: ['C1'], note: 'Divano scorrevole e doppio fondo regolabile (posizione alta vs bassa).' }] },
+        { brand: 'Volkswagen', name: 'Taigo', gens: [{ code: 'CS', label: 'CS1 • 2022–2026', from: 2022, to: 2026, vinCodes: ['CS'], note: 'Vano baule più inclinato rispetto a T-Cross; controllare presenza ruotino.' }] },
+        { brand: 'Volkswagen', name: 'Tiguan', gens: [
+          { code: 'AD1', label: 'II gen. (AD1) • 2016–2023', from: 2016, to: 2023, vinCodes: ['AD'], note: 'eHybrid ha batteria HV che rialza il vano baule rispetto a TSI/TDI/4Motion.' },
+          { code: 'CT1', label: 'III gen. (CT1) • 2024–2026', from: 2024, to: 2026, vinCodes: ['CT'], note: 'Nuovo pianale MQB evo: verificare eTSI vs eHybrid (batteria HV) e 4Motion.' }
+        ] },
+        { brand: 'Volkswagen', name: 'Tiguan Allspace', gens: [{ code: 'BW2', label: 'Allspace (BW2) • 2018–2024', from: 2018, to: 2024, vinCodes: ['BW'], note: 'Controllare rigorosamente configurazione 5 posti vs 7 posti (3ª fila a scomparsa).' }] },
+        { brand: 'Volkswagen', name: 'Passat', gens: [
+          { code: 'B8', label: 'B8 (3G) • 2015–2023', from: 2015, to: 2023, vinCodes: ['3G'], note: 'Differenza tra Variant termica/4Motion e GTE (fondo batteria HV).' },
+          { code: 'B9', label: 'B9 Variant (CJ) • 2024–2026', from: 2024, to: 2026, vinCodes: ['CJ'], note: 'Solo Variant; verificare versione eTSI/TDI vs eHybrid.' }
+        ] },
+        { brand: 'Volkswagen', name: 'Touran', gens: [{ code: '5T', label: '5T1 • 2016–2026', from: 2016, to: 2026, vinCodes: ['5T', '1T'], note: 'Configurazione 5 posti vs 7 posti (con 3ª fila abbattuta).' }] },
+        { brand: 'Volkswagen', name: 'Touareg', gens: [{ code: 'CR', label: 'III gen. (CR7) • 2018–2026', from: 2018, to: 2026, vinCodes: ['CR'], note: 'Verificare presenza ruotino o batteria eHybrid su vano bagagli.' }] },
+        { brand: 'Volkswagen', name: 'ID.3', gens: [{ code: 'E1', label: 'E11 / E12 • 2020–2026', from: 2020, to: 2026, vinCodes: ['E1'], note: 'Pianale abitacolo MEB piatto; baule distinto tra doppio fondo alto e fondo basso.' }] },
+        { brand: 'Volkswagen', name: 'ID.4', gens: [{ code: 'E2', label: 'E21 • 2021–2026', from: 2021, to: 2026, vinCodes: ['E2'], note: 'Vasca baule diversa tra Standard (senza doppiopiano) e versione con doppio fondo.' }] },
+        { brand: 'Volkswagen', name: 'ID.5', gens: [{ code: 'E3', label: 'E39 (Coupé) • 2022–2026', from: 2022, to: 2026, vinCodes: ['E3'], note: 'Condivide tappeti abitacolo MEB con ID.4; vasca baule specifica per soglia coupé.' }] },
+        { brand: 'Volkswagen', name: 'ID.7', gens: [{ code: 'ED', label: 'ED1 / Tourer • 2023–2026', from: 2023, to: 2026, vinCodes: ['ED'], note: 'Verificare carrozzeria Berlina (fastback) vs Tourer (SW).' }] },
+        { brand: 'Volkswagen', name: 'ID. Buzz', gens: [{ code: 'EB', label: 'EB1 (Cargo / Pro) • 2022–2026', from: 2022, to: 2026, vinCodes: ['EB'], note: 'Controllare versione passo corto (5p) vs LWB (6/7p) e presenza Multiflex Board.' }] },
+
+        // Cupra
+        { brand: 'Cupra', name: 'Formentor', gens: [{ code: 'KM', label: 'KM7 / Facelift • 2020–2026', from: 2020, to: 2026, vinCodes: ['KM'], note: 'VZ e-HYBRID ha pianale baule rialzato per batteria HV; VZ5 usa allestimento dedicato.' }] },
+        { brand: 'Cupra', name: 'Leon', gens: [{ code: 'KL', label: 'KL1 / KL8 • 2020–2026', from: 2020, to: 2026, vinCodes: ['KL'], note: 'Prefisso KL condiviso tra Cupra Leon e Seat Leon: distinguere 5p, Sportstourer e VZ e-HYBRID.' }] },
+        { brand: 'Cupra', name: 'Ateca', gens: [{ code: 'KH', label: 'KH7 • 2019–2026', from: 2019, to: 2026, vinCodes: ['KH'], note: '4Drive/VZ e impianto Beats Audio modificano l’altezza del fondo bagagli.' }] },
+        { brand: 'Cupra', name: 'Born', gens: [{ code: 'K1', label: 'K11 • 2021–2026', from: 2021, to: 2026, vinCodes: ['K1'], note: 'Pianale MEB piatto: distinguere Standard (basso) vs doppio fondo (alto).' }] },
+        { brand: 'Cupra', name: 'Terramar', gens: [{ code: 'KP', label: 'KP1 • 2024–2026', from: 2024, to: 2026, vinCodes: ['KP'], note: 'e-HYBRID riduce profondità baule rispetto a eTSI / TSI 4Drive.' }] },
+        { brand: 'Cupra', name: 'Tavascan', gens: [{ code: 'KR', label: 'KR1 • 2024–2026', from: 2024, to: 2026, vinCodes: ['KR'], note: 'SUV coupé elettrico MEB con piano piatto e portellone inclinato.' }] },
+
+        // Seat
+        { brand: 'Seat', name: 'Ibiza', gens: [{ code: 'KJ', label: 'KJ1 (5ª gen.) • 2017–2026', from: 2017, to: 2026, vinCodes: ['KJ'], note: 'Verificare presenza ruotino / doppio fondo per altezza vasca baule.' }] },
+        { brand: 'Seat', name: 'Arona', gens: [{ code: 'KJ7', label: 'KJ7 • 2018–2026', from: 2018, to: 2026, vinCodes: ['KJ'], note: 'Vasca baule non intercambiabile tra posizione alta e fondo basso.' }] },
+        { brand: 'Seat', name: 'Leon', gens: [
+          { code: '5F', label: 'Mk3 (5F) • 2013–2020', from: 2013, to: 2020, vinCodes: ['5F'], note: 'Distinguere berlina 5p/SC da ST Sportstourer (5F8).' },
+          { code: 'KL', label: 'Mk4 (KL1 / KL8) • 2020–2026', from: 2020, to: 2026, vinCodes: ['KL'], note: 'Codice KL condiviso con Cupra Leon; distinguere 5p, Sportstourer ed e-HYBRID.' }
+        ] },
+        { brand: 'Seat', name: 'Ateca', gens: [{ code: 'KH', label: 'KH7 • 2016–2026', from: 2016, to: 2026, vinCodes: ['KH'], note: 'Verificare trazione 2WD vs 4Drive per profondità vano baule.' }] },
+        { brand: 'Seat', name: 'Tarraco', gens: [{ code: 'KN', label: 'KN2 • 2019–2026', from: 2019, to: 2026, vinCodes: ['KN'], note: 'Verificare 5 posti vs 7 posti abbattuti vs versione e-HYBRID.' }] },
+
+        // Nissan
+        { brand: 'Nissan', name: 'Micra', gens: [{ code: 'K14', label: 'K14 • 2017–2025', from: 2017, to: 2025, vinCodes: ['K1', 'NK'], note: 'Ganci di fissaggio anteriori specifici Nissan.' }] },
+        { brand: 'Nissan', name: 'Juke', gens: [
+          { code: 'F15', label: 'I gen. (F15) • 2010–2019', from: 2010, to: 2019, vinCodes: ['F1'], note: 'Vano baule stretto; verificare presenza pannello doppio fondo.' },
+          { code: 'F16', label: 'II gen. (F16) • 2019–2026', from: 2019, to: 2026, vinCodes: ['F1'], note: 'Juke Hybrid ha batteria posteriore che modifica profondità piano baule.' }
+        ] },
+        { brand: 'Nissan', name: 'Qashqai', gens: [
+          { code: 'J11', label: 'II gen. (J11) • 2014–2021', from: 2014, to: 2021, vinCodes: ['J1'], note: 'Pannelli divisori regolabili: verificare posizione alta vs bassa.' },
+          { code: 'J12', label: 'III gen. (J12) • 2021–2026', from: 2021, to: 2026, vinCodes: ['J1'], note: 'e-POWER e Mild Hybrid hanno configurazione divisori baule diversa.' }
+        ] },
+        { brand: 'Nissan', name: 'X-Trail', gens: [
+          { code: 'T32', label: 'III gen. (T32) • 2014–2022', from: 2014, to: 2022, vinCodes: ['T3'], note: 'Obbligatorio verificare 5 posti vs 7 posti prima dell’ordine baule.' },
+          { code: 'T33', label: 'IV gen. (T33) • 2022–2026', from: 2022, to: 2026, vinCodes: ['T3'], note: 'e-POWER / e-4ORCE: sagoma diversa tra 5 posti e 7 posti (3ª fila chiusa).' }
+        ] },
+        { brand: 'Nissan', name: 'Ariya', gens: [{ code: 'FE0', label: 'FE0 • 2022–2026', from: 2022, to: 2026, vinCodes: ['FE'], note: 'Pianale piatto EV; verificare doppio fondo tra 2WD ed e-4ORCE.' }] },
+        { brand: 'Nissan', name: 'Leaf', gens: [{ code: 'ZE1', label: 'II gen. (ZE1) • 2018–2025', from: 2018, to: 2025, vinCodes: ['ZE'], note: 'Vano bagagli profondo con alloggiamento cavi laterale.' }] }
+      ];
+
+      const WMI_MAP = {
+        WVW: { group: 'Volkswagen', label: 'VW Auto (Germania)' },
+        WVG: { group: 'Volkswagen', label: 'VW SUV/MPV (Germania)' },
+        WV1: { group: 'Volkswagen', label: 'VW Veicoli Commerciali' },
+        WV2: { group: 'Volkswagen', label: 'VW Multivan/Buzz' },
+        '3VW': { group: 'Volkswagen', label: 'VW Auto (Messico)' },
+        VSS: { group: 'Seat / Cupra', label: 'SEAT / Cupra (Spagna — prefisso condiviso)' },
+        VSX: { group: 'Seat / Cupra', label: 'SEAT / Cupra' },
+        SJN: { group: 'Nissan', label: 'Nissan UK / Europe' },
+        JN1: { group: 'Nissan', label: 'Nissan Japan' },
+        VSK: { group: 'Nissan', label: 'Nissan Spain' },
+        VNV: { group: 'Nissan', label: 'Nissan France / EV' }
+      };
+
+      const YEAR_MAP = {
+        '9': 2009, A: 2010, B: 2011, C: 2012, D: 2013, E: 2014,
+        F: 2015, G: 2016, H: 2017, J: 2018, K: 2019, L: 2020,
+        M: 2021, N: 2022, P: 2023, R: 2024, S: 2025, T: 2026
+      };
+
+      const SAMPLE_VIN_META = {
+        WVWZZZCDZPW091244: { brand: 'Volkswagen', model: 'Golf 8', gen: 'CD', variant: 'Variant (SW)' },
+        WVGZZZADZPW089412: { brand: 'Volkswagen', model: 'Tiguan', gen: 'AD1', variant: 'eHybrid (PHEV)' },
+        WVWZZZEDZRW011209: { brand: 'Volkswagen', model: 'ID.7', gen: 'ED', variant: 'Berlina / Fastback EV' },
+        VSSZZZKMZPR023190: { brand: 'Cupra', model: 'Formentor', gen: 'KM', variant: 'VZ e-HYBRID (PHEV)' },
+        VSSZZZK1ZRP008745: { brand: 'Cupra', model: 'Born', gen: 'K1', variant: 'Doppio fondo (alto)' },
+        VSSZZZKLZPR019284: { brand: 'Seat', model: 'Leon', gen: 'KL', variant: 'e-HYBRID (PHEV)' },
+        VSSZZZKJZNR052103: { brand: 'Seat', model: 'Arona', gen: 'KJ7', variant: 'Piano baule alto' },
+        SJNTAAJ12U1048291: { brand: 'Nissan', model: 'Qashqai', gen: 'J12', variant: 'e-POWER (piano alto)' },
+        JN1BAFE00U0019342: { brand: 'Nissan', model: 'Ariya', gen: 'FE0', variant: 'e-4ORCE (AWD EV)' }
+      };
+
+      // ============================================================
+      // CATALOG PRODUCTS — Workplace technical rows (indicative codes)
+      // ============================================================
+      const P = [
+        // Helper fields: id, brand, model, gen, years, code, group ('Tappeti' | 'Vasche'), type, material, edge, fixing, body, power, bootConfig, criticalNote, svg
+        // --- VW GOLF 6 (5K) ---
+        { id:'vw-g6-t1', brand:'Volkswagen', model:'Golf 6', gen:'5K', years:'2009–2013', code:'1K1061502A 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'28 mm', fixing:'Clip tonde VW Ø 24 mm (2 ant.)', body:'Berlina 5p / Variant', power:'TSI / TDI', bootConfig:'Abitacolo', criticalNote:'Verificato OEM set 2 tappeti anteriori Golf 5/6. Verificare separatamente il kit posteriore.', svg:'mat-rubber' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/interior-volkswagen-rubber-mats-front-golf-5-6-4735.htm' },
+        { id:'vw-g6-b1', brand:'Volkswagen', model:'Golf 6', gen:'5K', years:'2009–2013', code:'1K0061160', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'40 mm', fixing:'Incastro su misura', body:'Berlina 5p', power:'TSI / TDI', bootConfig:'Piano baule standard', criticalNote:'Vasca flessibile PE fondo base PR 3GA (Golf 2004–2012). Variante rigida: 5K0061161.', svg:'tray-rubber' , verified:true, sourceName:'Cox Motor Parts (VW)', sourceUrl:'https://www.coxmotorparts.co.uk/product/vw-shop/vw-golf/vw-golf-mk5-2003-2008/golf-2004-2009/genuine-vw-golf-flexible-loadliner-2005-2009/' },
+
+        // --- VW GOLF 7 (5G) ---
+        { id:'vw-g7-t1', brand:'Volkswagen', model:'Golf 7', gen:'5G', years:'2013–2020', code:'5G1061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE alta densità', edge:'30 mm', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p / Variant', power:'TSI / TDI / GTI / R', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma all-weather Golf 7 (inclusi Variant, GTI, R). Guida a sinistra (LHD).', svg:'mat-rubber' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/178565425681' },
+        { id:'vw-g7-t2', brand:'Volkswagen', model:'Golf 7', gen:'5G', years:'2013–2020', code:'5G1863011 WLE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 680 g/m²', edge:'8 mm cucito', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p', power:'GTE / e-Golf', bootConfig:'Abitacolo', criticalNote:'Velour nero con cuciture blu dedicato Golf 7 GTE (compatibile anche Golf 8 GTE Limousine 5H).', svg:'mat-velour' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/vw-golf-7-gte-golf-8-gte-genuine-velour-floor-mats-black-blue-stitching' },
+        { id:'vw-g7-b1', brand:'Volkswagen', model:'Golf 7', gen:'5G', years:'2013–2020', code:'5G0061161', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'42 mm', fixing:'Incastro su misura', body:'Berlina 5p', power:'TSI / TDI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca plastica stile europeo con bordo rialzato ~50 mm e logo Golf.', svg:'tray-rubber' , verified:true, sourceName:'VW Accessories OEM', sourceUrl:'https://vwaccessories.oempartsonline.com/oem-parts/volkswagen-accessories-plastic-trunk-liner-european-style-5g0061161' },
+        { id:'vw-g7-b2', brand:'Volkswagen', model:'Golf 7', gen:'5G', years:'2013–2020', code:'5G9061160', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'46 mm', fixing:'Incastro vano Variant', body:'Variant (SW)', power:'TSI / TDI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Inserto protezione baule originale VW Golf 7 Variant (SW).', svg:'tray-thermo' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/p/888018461' },
+
+        // --- VW GOLF 8 (CD) ---
+        { id:'vw-g8-t1', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'5H1061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE riciclabile', edge:'34 mm', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p / Variant', power:'TSI / TDI / eTSI', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma Golf VIII. Per soli 2 anteriori: 5H1061502 82V.', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/oem-2g1061502-82v-rubber-mats-for/' },
+        { id:'vw-g8-t2', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'5H1061270 WGK', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 740 g/m²', edge:'8 mm nabukato', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p / Variant', power:'GTI / R (4Motion)', bootConfig:'Abitacolo', criticalNote:'Set 4 pz velour Premium LHD con logo GOLF standard (verificare se richiesto logo GTI/R dedicato).', svg:'mat-velour' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/genuine-volkswagen-textile-floor-mats-4-piece-premium-set-vw-golf-8-20115.htm' },
+        { id:'vw-g8-t3', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'5H1061502 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'32 mm', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p', power:'eHybrid / GTE (PHEV)', bootConfig:'Abitacolo', criticalNote:'Verificato OEM set 2 anteriori Golf 8 (GTI/GTE/R). NON adatto a mild hybrid mHEV (codice PR 0K4).', svg:'mat-rubber' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/287168334191' },
+        { id:'vw-g8-b1', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'5H0061161', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + inserto TPE', edge:'48 mm', fixing:'Incastro su misura', body:'Berlina 5p', power:'TSI / TDI / eTSI / GTI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule rigida/termoformata originale VW Golf 8 (5H).', svg:'tray-thermo' , verified:true, sourceName:'WW Spares (VW OEM)', sourceUrl:'https://www.wwspares.com/en/products/5h0061161' },
+        { id:'vw-g8-b2', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'5H0061160', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE elastica', edge:'44 mm', fixing:'Incastro fondo inferiore', body:'Berlina 5p', power:'TSI / TDI / eTSI', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Inserto baule originale VW Golf 8 (5H) con superficie antiscivolo.', svg:'tray-rubber' , verified:true, sourceName:'WW Spares (VW OEM)', sourceUrl:'https://www.wwspares.com/en/products/5h0061160' },
+        { id:'vw-g8-b3', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'5H9061210A', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Alette + lembo soglia', body:'Variant (SW)', power:'TSI / TDI / eTSI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Tappetino reversibile velour/gomma con paracolpi ripiegabile per piano variabile.', svg:'tray-reversible' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/reversible-mat-variable-loading-floor-golf-8-viii-variant-genuine-volkswagen-28340.htm' },
+        { id:'vw-g8-b4', brand:'Volkswagen', model:'Golf 8', gen:'CD', years:'2020–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'38 mm', fixing:'Incastro vano HV', body:'Berlina 5p', power:'eHybrid / GTE (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice specifico per fondo rialzato eHybrid/GTE non confermato online. Verificare su ETKA con VIN.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+
+        // --- VW POLO, T-ROC, T-CROSS, TAIGO ---
+        { id:'vw-polo-t1', brand:'Volkswagen', model:'Polo', gen:'AW', years:'2018–2026', code:'2G1061502 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'28 mm', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p', power:'TSI / GTI', bootConfig:'Abitacolo', criticalNote:'Verificato OEM set 2 tappeti anteriori Polo VI (2017+). Verificare kit posteriore se necessario.', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/oem-2g1061502-82v-rubber-mats-for/' },
+        { id:'vw-polo-b1', brand:'Volkswagen', model:'Polo', gen:'AW', years:'2018–2026', code:'2G0061161', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE flessibile', edge:'38 mm', fixing:'Incastro su misura', body:'Berlina 5p', power:'TSI', bootConfig:'Piano alto / ruotino', criticalNote:'Vasca baule originale Polo AW (2017–2024) per piano variabile (codice PR 3GD).', svg:'tray-rubber' , verified:true, sourceName:'WW Spares (VW OEM)', sourceUrl:'https://www.wwspares.com/en/products/2g0061161' },
+        { id:'vw-troc-t1', brand:'Volkswagen', model:'T-Roc', gen:'A1', years:'2018–2026', code:'2GA061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE 3D', edge:'35 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'2WD / 4Motion / R', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma OEM T-Roc (2018+) e T-Roc R (2020+).', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/oem-2ga061500-82v-rubber-mats-for/' },
+        { id:'vw-troc-t2', brand:'Volkswagen', model:'T-Roc', gen:'A1', years:'2020–2026', code:'2GC061270 WGK', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 680 g/m²', edge:'8 mm cucito', fixing:'Clip tonde VW (2 ant.)', body:'Cabriolet 2p', power:'TSI 2WD', bootConfig:'Abitacolo', criticalNote:'Set velour nero OEM dedicato T-Roc Cabrio (2019+).', svg:'mat-velour' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/detail/019840aa3fc37300b92e1032d2cc83ac' },
+        { id:'vw-troc-b1', brand:'Volkswagen', model:'T-Roc', gen:'A1', years:'2018–2026', code:'2GA061160', group:'Vasche', type:'Vasca baule termoformata', material:'PE HD + grip centrale', edge:'46 mm', fixing:'Incastro su misura', body:'SUV 5p', power:'2WD / 4Motion', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule originale VW T-Roc (A1, dal 2017). Verificare posizione piano su 4Motion.', svg:'tray-thermo' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/198682863435' },
+        { id:'vw-tcross-t1', brand:'Volkswagen', model:'T-Cross', gen:'C1', years:'2019–2026', code:'2GM061270 WGK', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 620 g/m²', edge:'8 mm cucito', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'TSI', bootConfig:'Abitacolo', criticalNote:'Set 4 pz velour Premium nero LHD per VW T-Cross C1 (2019+).', svg:'mat-velour' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/vw-t-cross-floor-mats-velour-mats-set-4-piece-black-genuine-volkswagen-26721.htm' },
+        { id:'vw-tcross-b1', brand:'Volkswagen', model:'T-Cross', gen:'C1', years:'2019–2026', code:'2GM061160', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Taglio panchetta scorrevole', body:'SUV 5p', power:'TSI', bootConfig:'Piano regolabile (alto/basso)', criticalNote:'Vasca flessibile foam PE piano variabile posizione alta (PR 3GN). Rigida: 2GM061161.', svg:'tray-reversible' , verified:true, sourceName:'Cox Motor Parts (VW)', sourceUrl:'https://www.coxmotorparts.co.uk/product/vw-shop/vw-t-cross/accessories-vw-t-cross/genuine-vw-t-cross-2019-flexible-loadliner/' },
+        { id:'vw-taigo-t1', brand:'Volkswagen', model:'Taigo', gen:'CS', years:'2022–2026', code:'2G7061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'30 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV Coupé 5p', power:'TSI', bootConfig:'Abitacolo', criticalNote:'Set completo anteriore + posteriore in gomma OEM VW Taigo (CS).', svg:'mat-rubber' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/266719289039' },
+        { id:'vw-taigo-b1', brand:'Volkswagen', model:'Taigo', gen:'CS', years:'2022–2026', code:'2G7061161', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'40 mm', fixing:'Incastro su misura', body:'SUV Coupé 5p', power:'TSI', bootConfig:'Piano alto / ruotino', criticalNote:'Vasca baule originale VW Taigo (CS) per piano variabile posizione superiore.', svg:'tray-rubber' , verified:true, sourceName:'WW Spares (VW OEM)', sourceUrl:'https://www.wwspares.com/en/products/2g7061161' },
+
+        // --- VW TIGUAN & ALLSPACE ---
+        { id:'vw-tig-t1', brand:'Volkswagen', model:'Tiguan', gen:'AD1', years:'2016–2023', code:'5NB061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE pesante', edge:'36 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'TSI / TDI / 4Motion', bootConfig:'Abitacolo', criticalNote:'Set 4 pz all-weather nero titanio LHD per VW Tiguan II (AD1, 2016+).', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/5nb061500-82v-volkswagen-tiguan-all-weather/' },
+        { id:'vw-tig-t2', brand:'Volkswagen', model:'Tiguan', gen:'AD1', years:'2021–2023', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 720 g/m²', edge:'9 mm nabukato', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'eHybrid (PHEV)', bootConfig:'Abitacolo', criticalNote:'Codice specifico velour eHybrid non confermato online. Verificare su ETKA con numero telaio (VIN).', svg:'mat-velour' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'vw-tig-b1', brand:'Volkswagen', model:'Tiguan', gen:'AD1', years:'2016–2023', code:'5NA061160', group:'Vasche', type:'Vasca baule termoformata', material:'ABS/PE + pad TPE', edge:'52 mm', fixing:'Incastro integrale', body:'SUV 5p', power:'TSI / TDI / 4Motion', bootConfig:'Piano baule superiore (alto)', criticalNote:'Inserto PE bordo 30 mm per Tiguan AD1 piano variabile (PR 3GB, compatibile 4Motion).', svg:'tray-thermo' , verified:true, sourceName:'WW Spares (VW OEM)', sourceUrl:'https://www.wwspares.com/en/products/5na061160' },
+        { id:'vw-tig-b2', brand:'Volkswagen', model:'Tiguan', gen:'AD1', years:'2021–2023', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE flessibile', edge:'40 mm', fixing:'Incastro vano HV', body:'SUV 5p', power:'eHybrid (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice specifico vasca PHEV eHybrid AD1 non confermato online. Verificare su ETKA con VIN.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'vw-tig3-t1', brand:'Volkswagen', model:'Tiguan', gen:'CT1', years:'2024–2026', code:'571061550 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE riciclata', edge:'34 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'eTSI / TDI / eHybrid / 4Motion', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma Plus nero LHD per VW Tiguan 3 (CT1, 2024+).', svg:'mat-rubber' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/rubber-floor-mats-plus-vw-tiguan-3-ct1-4-piece-black-genuine-volkswagen-35716.htm' },
+        { id:'vw-tig3-b1', brand:'Volkswagen', model:'Tiguan', gen:'CT1', years:'2024–2026', code:'571061161', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'48 mm', fixing:'Incastro integrale', body:'SUV 5p', power:'eTSI / TDI / 4Motion', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule rigida originale VW Tiguan 3 (CT1) per piano di carico variabile.', svg:'tray-thermo' , verified:true, sourceName:'Volkswagen Parts UK', sourceUrl:'https://volkswagenparts.co.uk/product/touareg-2018-cr-boot-tray-760-061-161/' },
+        { id:'vw-tig3-b2', brand:'Volkswagen', model:'Tiguan', gen:'CT1', years:'2024–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'38 mm', fixing:'Incastro vano HV', body:'SUV 5p', power:'eHybrid (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice specifico vasca eHybrid (PHEV) Tiguan 3 CT1 non confermato online. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'vw-all-t1', brand:'Volkswagen', model:'Tiguan Allspace', gen:'BW2', years:'2018–2024', code:'5NL061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE pesante', edge:'35 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p / 7p', power:'TSI / TDI / 4Motion', bootConfig:'Abitacolo (1ª-2ª fila)', criticalNote:'Set 4 pz all-weather anteriore e posteriore per VW Tiguan Allspace (BW2).', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/5nl061500-82v-volkswagen-tiguan-allspace-all/' },
+        { id:'vw-all-b1', brand:'Volkswagen', model:'Tiguan Allspace', gen:'BW2', years:'2018–2024', code:'5NL061161', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'50 mm', fixing:'Incastro integrale', body:'SUV 5 posti', power:'TSI / TDI / 4Motion', bootConfig:'Solo 5 posti (fondo alto)', criticalNote:'Vasca semi-rigida originale VW Tiguan Allspace (2018–2025) con logo TIGUAN.', svg:'tray-thermo' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/406036470977' },
+        { id:'vw-all-b2', brand:'Volkswagen', model:'Tiguan Allspace', gen:'BW2', years:'2018–2024', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE flessibile', edge:'38 mm', fixing:'Incastro con piega 3ª fila', body:'SUV 7 posti', power:'TSI / TDI / 4Motion', bootConfig:'7 posti (3ª fila abbattuta)', criticalNote:'Codice dedicato versione 7 posti (3a fila abbattuta) non confermato separatamente. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+
+        // --- VW PASSAT, TOURAN, TOUAREG ---
+        { id:'vw-pas8-t1', brand:'Volkswagen', model:'Passat', gen:'B8', years:'2015–2023', code:'3G1061270 WGK', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 750 g/m²', edge:'9 mm cucito', fixing:'Clip tonde VW (2 ant.)', body:'Berlina / Variant', power:'TSI / TDI / 4Motion', bootConfig:'Abitacolo', criticalNote:'Set 4 pz velour Premium LHD per Passat B8 Berlina, Variant e Alltrack.', svg:'mat-velour' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/tuning-styling-vw-passat-b8-interior-velours-floor-mats-premium-with-lettering-4-pieces-genuine-13402.htm' },
+        { id:'vw-pas8-b1', brand:'Volkswagen', model:'Passat', gen:'B8', years:'2015–2023', code:'3G9061161', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'12 mm + paracolpi', fixing:'Alette + velcro', body:'Variant (SW)', power:'TSI / TDI / 4Motion', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca rigida PE bordo ~4 cm Passat B8 Variant, piano variabile posizione alta.', svg:'tray-reversible' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/luggage-compartment-boot-net-2/oem-3g9061161-passat-b8-estate-luggage/' },
+        { id:'vw-pas8-b2', brand:'Volkswagen', model:'Passat', gen:'B8', years:'2019–2023', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'38 mm', fixing:'Incastro vano HV', body:'Variant (SW)', power:'GTE (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice specifico per fondo batteria HV Passat B8 GTE non confermato online. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'vw-pas9-t1', brand:'Volkswagen', model:'Passat', gen:'B9', years:'2024–2026', code:'3J1061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE riciclata', edge:'32 mm', fixing:'Clip tonde VW (2 ant.)', body:'Variant (SW)', power:'eTSI / TDI / eHybrid', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma Premium nero LHD per VW Passat B9 Variant (2024+).', svg:'mat-rubber' , verified:true, sourceName:'Kunzmann (VW Original)', sourceUrl:'https://www.kunzmann.de/shop/en-gb/p/rubber-floor-mats-vw-passat-b9-variant-premium-4-piece-black-genuine-volkswagen-35950.htm' },
+        { id:'vw-pas9-b1', brand:'Volkswagen', model:'Passat', gen:'B9', years:'2024–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'44 mm', fixing:'Incastro vano HV', body:'Variant (SW)', power:'eHybrid (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice specifico per Passat B9 Variant eHybrid (PHEV) non confermato online. Verificare su ETKA.', svg:'tray-thermo' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'vw-tou-t1', brand:'Volkswagen', model:'Touran', gen:'5T', years:'2016–2026', code:'5QB061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'32 mm', fixing:'Clip tonde VW (2 ant.)', body:'Monovolume 5/7p', power:'TSI / TDI', bootConfig:'Abitacolo (1ª-2ª fila)', criticalNote:'Set gomma all-weather nero OEM per VW Touran 2 (5T, 2015+).', svg:'mat-rubber' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/vw-touran-2-rubber-floor-mats-black-with-lettering' },
+        { id:'vw-tou-b1', brand:'Volkswagen', model:'Touran', gen:'5T', years:'2016–2026', code:'5QA061160', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE elastica', edge:'44 mm', fixing:'Incastro fondo baule', body:'Monovolume 5/7p', power:'TSI / TDI', bootConfig:'5 posti / 7p chiusa', criticalNote:'Riferimento OE vasca baule VW Touran 5T1 (2015–2019+). Verificare su 7 posti con 3a fila chiusa.', svg:'tray-rubber' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/305605348242' },
+        { id:'vw-treg-t1', brand:'Volkswagen', model:'Touareg', gen:'CR', years:'2018–2026', code:'761061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE Heavy-Duty', edge:'38 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'TDI / eHybrid / R', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma all-weather LHD per VW Touareg III (CR, 2018+).', svg:'mat-rubber' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/287168475878' },
+        { id:'vw-treg-b1', brand:'Volkswagen', model:'Touareg', gen:'CR', years:'2018–2026', code:'760061161', group:'Vasche', type:'Vasca baule termoformata', material:'ABS/PE + pad TPE', edge:'50 mm', fixing:'Incastro integrale', body:'SUV 5p', power:'TDI / eHybrid', bootConfig:'Piano standard', criticalNote:'Vasca baule PE bordo 30–40 mm per Touareg CR (2018+) piano base piatto.', svg:'tray-thermo' , verified:true, sourceName:'Volkswagen Parts UK', sourceUrl:'https://volkswagenparts.co.uk/product/touareg-2018-cr-boot-tray-760-061-161/' },
+
+        // --- VW ID.3, ID.4, ID.5, ID.7, ID. BUZZ ---
+        { id:'vw-id3-t1', brand:'Volkswagen', model:'ID.3', gen:'E1', years:'2020–2026', code:'10B061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE riciclata', edge:'30 mm', fixing:'Clip tonde VW (2 ant.)', body:'Berlina 5p', power:'Elettrica (MEB)', bootConfig:'Abitacolo', criticalNote:'Set gomma OEM VW ID.3. Per soli 2 anteriori: 10B061502 82V.', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/oem-2g1061502-82v-rubber-mats-for/' },
+        { id:'vw-id3-b1', brand:'Volkswagen', model:'ID.3', gen:'E1', years:'2020–2026', code:'10A061160', group:'Vasche', type:'Vasca baule termoformata', material:'PE termoformato', edge:'42 mm', fixing:'Incastro doppiopiano', body:'Berlina 5p', power:'Elettrica (MEB)', bootConfig:'Piano baule superiore (alto)', criticalNote:'Inserto protezione baule originale VW ID.3 (E1).', svg:'tray-thermo' , verified:true, sourceName:'Catalogo OEM VW / eBay', sourceUrl:'https://www.ebay.com/itm/265245052044' },
+        { id:'vw-id4-t1', brand:'Volkswagen', model:'ID.4', gen:'E2', years:'2021–2026', code:'11B061500 82V', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE ecologica', edge:'34 mm', fixing:'Clip tonde VW (2 ant.)', body:'SUV 5p', power:'Elettrica / GTX (MEB)', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma all-season OEM per VW ID.4.', svg:'mat-rubber' , verified:true, sourceName:'Cars Equipment (VW AG)', sourceUrl:'https://www.cars-equipment.com/en/shop/floor-carpets-16/oem-2g1061502-82v-rubber-mats-for/' },
+        { id:'vw-id4-b1', brand:'Volkswagen', model:'ID.4', gen:'E2', years:'2021–2026', code:'11A061160', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'45 mm', fixing:'Incastro fondo basso', body:'SUV 5p', power:'Elettrica (MEB)', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Vasca flessibile piano baule base (PR 3GA). Per piano variabile (PR 3GN): 11A061160A.', svg:'tray-rubber' , verified:true, sourceName:'Volkswagen Ireland (PDF)', sourceUrl:'https://www.volkswagen.ie/idhub/content/dam/onehub_pkw/importers/ie/aftersales-update-3-0/accessories-brochures/VWI_ID.4_Accessories.pdf' },
+        { id:'vw-id4-b2', brand:'Volkswagen', model:'ID.4', gen:'E2', years:'2021–2026', code:'11A061210', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Incastro piano alto', body:'SUV 5p', power:'Elettrica / GTX', bootConfig:'Piano baule superiore (alto)', criticalNote:'Tappetino reversibile velour/gomma con protezione soglia per piano variabile ID.4/ID.5.', svg:'tray-reversible' , verified:true, sourceName:'Volkswagen Ireland (PDF)', sourceUrl:'https://www.volkswagen.ie/idhub/content/dam/onehub_pkw/importers/ie/aftersales-update-3-0/accessories-brochures/VWI_ID.4_Accessories.pdf' },
+        { id:'vw-id5-b1', brand:'Volkswagen', model:'ID.5', gen:'E3', years:'2022–2026', code:'11E061161', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'42 mm', fixing:'Incastro piano alto', body:'SUV Coupé 5p', power:'Elettrica / GTX', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule PE originale VW ID.5 e GTX (2022+) per piano variabile (PR 3GN).', svg:'tray-thermo' , verified:true, sourceName:'Volkswagen Parts UK', sourceUrl:'https://volkswagenparts.co.uk/product/touareg-2018-cr-boot-tray-760-061-161/' },
+        { id:'vw-id7-t1', brand:'Volkswagen', model:'ID.7', gen:'ED', years:'2023–2026', code:'14B061270 WGK', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour riciclato 720 g/m²', edge:'8 mm nabukato', fixing:'Clip tonde VW (2 ant.)', body:'Berlina / Tourer', power:'Elettrica (MEB)', bootConfig:'Abitacolo', criticalNote:'Set 4 pz velour Premium nero cuciture grigie LHD per ID.7 / ID.7 Tourer (ED2, 2023+).', svg:'mat-velour' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/vw-id.7-floor-mats-velour-genuine-premium-set-black' },
+        { id:'vw-id7-b1', brand:'Volkswagen', model:'ID.7', gen:'ED', years:'2023–2026', code:'14B061161', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + inserto TPE', edge:'42 mm', fixing:'Incastro su misura', body:'Berlina Fastback', power:'Elettrica (MEB)', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule bordo 35 mm per VW ID.7 e Tourer (2023+) piano variabile posizione alta.', svg:'tray-thermo' , verified:true, sourceName:'Volkswagen Parts UK', sourceUrl:'https://volkswagenparts.co.uk/product/touareg-2018-cr-boot-tray-760-061-161/' },
+        { id:'vw-buzz-t1', brand:'Volkswagen', model:'ID. Buzz', gen:'EB', years:'2022–2026', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE Heavy-Duty', edge:'36 mm', fixing:'Clip originali VW', body:'MPV 5p / LWB', power:'Elettrica (MEB)', bootConfig:'Abitacolo anteriore', criticalNote:'Riferimento EU LHD non confermato. Per mercato USA LWB esiste 1T3061530 82V (1a+2a fila). Verificare su ETKA.', svg:'mat-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'vw-buzz-b1', brand:'Volkswagen', model:'ID. Buzz', gen:'EB', years:'2022–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'40 mm', fixing:'Incastro su misura', body:'MPV 5 posti', power:'Elettrica (MEB)', bootConfig:'Con Multiflex Board', criticalNote:'Riferimento EU SWB con Multiflex Board non confermato (per USA 2025: 1T3-061-161-C).', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+
+        // --- CUPRA ---
+        { id:'cu-form-t1', brand:'Cupra', model:'Formentor', gen:'KM', years:'2020–2026', code:'5FG061500 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE sportiva', edge:'32 mm', fixing:'Clip tonde Cupra (2 ant.)', body:'SUV Coupé 5p', power:'1.5 / 2.0 / 4Drive', bootConfig:'Abitacolo', criticalNote:'Set 4 pz TPE LHD con logo CUPRA. NON compatibile con motorizzazioni MHEV.', svg:'mat-rubber' , verified:true, sourceName:'CUPRA Accessories Official', sourceUrl:'https://cupraaccessories.com/xx/product/product/29003/290025/29138' },
+        { id:'cu-form-t2', brand:'Cupra', model:'Formentor', gen:'KM', years:'2021–2026', code:'5FG863011P LOE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 750 g/m² rame', edge:'8 mm nabukato', fixing:'Clip tonde Cupra (2 ant.)', body:'SUV Coupé 5p', power:'VZ / VZ5 4Drive', bootConfig:'Abitacolo', criticalNote:'Set velour Premium VZ5. Variante rame/nero standard: 5FG863011L LOE.', svg:'mat-velour' , verified:true, sourceName:'Catalogo OEM CUPRA / eBay', sourceUrl:'https://www.ebay.com/itm/385421050633' },
+        { id:'cu-form-b1', brand:'Cupra', model:'Formentor', gen:'KM', years:'2020–2026', code:'5FF061201C', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'46 mm', fixing:'Incastro su misura', body:'SUV Coupé 5p', power:'1.5 / 2.0 / VZ5', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca semi-rigida originale CUPRA Formentor (2020–2024+). NON compatibile con PHEV.', svg:'tray-thermo' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/cupra-formentor-boot-protector-tray' },
+        { id:'cu-form-b2', brand:'Cupra', model:'Formentor', gen:'KM', years:'2021–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'38 mm', fixing:'Incastro vano HV', body:'SUV Coupé 5p', power:'VZ e-HYBRID (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice vasca dedicato Formentor VZ e-HYBRID (PHEV) non confermato online. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'cu-leon-t1', brand:'Cupra', model:'Leon', gen:'KL', years:'2020–2026', code:'5FG863011S LOE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 700 g/m² rame', edge:'8 mm cucito', fixing:'Clip tonde Cupra (2 ant.)', body:'5p / Sportstourer', power:'TSI / 4Drive / VZ e-HYBRID', bootConfig:'Abitacolo', criticalNote:'Set 4 pz Dynamic LHD per CUPRA Leon 5p/SP PA e Formentor PA. NON compatibile con mHEV 1.5 eTSI.', svg:'mat-velour' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/cupra-floor-mats-dynamic-finish' },
+        { id:'cu-leon-b1', brand:'Cupra', model:'Leon', gen:'KL', years:'2020–2026', code:'5FA061201', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'40 mm', fixing:'Incastro KL1', body:'Berlina 5p (KL1)', power:'TSI / VZ', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca foam berlina 5p senza doppio fondo. NON compatibile con versioni PHEV.', svg:'tray-rubber' , verified:true, sourceName:'Cox Motor Parts (SEAT/CUPRA)', sourceUrl:'https://www.coxmotorparts.co.uk/product/seat-shop/genuine-seat-leon-foam-boot-liner-tray-2020-onwards/' },
+        { id:'cu-leon-b2', brand:'Cupra', model:'Leon', gen:'KL', years:'2020–2026', code:'5FE061201E', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'46 mm', fixing:'Incastro KL8', body:'Sportstourer (KL8)', power:'TSI / 4Drive', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule semi-rigida originale CUPRA Leon Sportstourer (KL8).', svg:'tray-thermo' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/semi-rigid-boot-tray-for-cupra-leon-sportstourer' },
+        { id:'cu-leon-b3', brand:'Cupra', model:'Leon', gen:'KL', years:'2021–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'36 mm', fixing:'Incastro vano HV', body:'5p / Sportstourer', power:'VZ e-HYBRID (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice vasca dedicato Leon KL VZ e-HYBRID (PHEV) non confermato online. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'cu-ateca-t1', brand:'Cupra', model:'Ateca', gen:'KH', years:'2019–2026', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE rinforzata', edge:'34 mm', fixing:'Clip tonde Cupra (2 ant.)', body:'SUV 5p', power:'FWD / 4Drive / VZ', bootConfig:'Abitacolo', criticalNote:'Codice gomma LHD non confermato (confermato solo RHD 5FH061500 041 e tessuto carbonio 576863011E LOE).', svg:'mat-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'cu-ateca-b1', brand:'Cupra', model:'Ateca', gen:'KH', years:'2019–2026', code:'575061201A', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm cucito', fixing:'Incastro SUV', body:'SUV 5p', power:'4Drive / VZ', bootConfig:'Piano alto / ruotino / Beats', criticalNote:'Tappetino baule reversibile impermeabile originale CUPRA Ateca (2018–2020 e PA 2020+).', svg:'tray-reversible' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/cupra-ateca-boot-mat' },
+        { id:'cu-born-t1', brand:'Cupra', model:'Born', gen:'K1', years:'2021–2026', code:'1EB061500A 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE riciclata', edge:'30 mm', fixing:'Clip tonde Cupra (2 ant.)', body:'Berlina 5p', power:'Elettrica (58/77 kWh/VZ)', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma OEM LHD per CUPRA Born.', svg:'mat-rubber' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/cupra-born-rubber-mats' },
+        { id:'cu-born-b1', brand:'Cupra', model:'Born', gen:'K1', years:'2021–2026', code:'1EA061201', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'42 mm', fixing:'Incastro fondo basso', body:'Berlina 5p', power:'Elettrica (MEB)', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Vasca semi-rigida originale con logo CUPRA per Born (K1).', svg:'tray-rubber' , verified:true, sourceName:'Catalogo OEM CUPRA / eBay', sourceUrl:'https://www.ebay.com/itm/255551958668' },
+        { id:'cu-born-b2', brand:'Cupra', model:'Born', gen:'K1', years:'2021–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule termoformata', material:'PE termoformato', edge:'42 mm', fixing:'Incastro doppio fondo', body:'Berlina 5p', power:'Elettrica (MEB)', bootConfig:'Piano baule superiore (alto)', criticalNote:'Codice specifico per piano superiore doppio fondo CUPRA Born non confermato separatamente.', svg:'tray-thermo' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'cu-terr-t1', brand:'Cupra', model:'Terramar', gen:'KP', years:'2024–2026', code:'578863011E LOE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 740 g/m² bronzo', edge:'9 mm nabukato', fixing:'Clip tonde Cupra (2 ant.)', body:'SUV 5p', power:'eTSI / 4Drive / e-HYBRID', bootConfig:'Abitacolo', criticalNote:'Set 4 pz velour originale CUPRA Terramar VZ (finitura High Canyon Bordeaux).', svg:'mat-velour' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/cupra-terramar-car-mats-velour-genuine-set-bordeaux' },
+        { id:'cu-terr-b1', brand:'Cupra', model:'Terramar', gen:'KP', years:'2024–2026', code:'578061201A', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE spessore+', edge:'42 mm', fixing:'Incastro vano HV', body:'SUV 5p', power:'e-HYBRID (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Vasca baule originale CUPRA Terramar per piano di carico superiore (doppio fondo).', svg:'tray-rubber' , verified:true, sourceName:'CUPRA Official Shop EU', sourceUrl:'https://shop.cupraofficial.com/en-eu/products/cupra-terramar-boot-tray-for-upper-level' },
+        { id:'cu-tav-t1', brand:'Cupra', model:'Tavascan', gen:'KR', years:'2024–2026', code:'5FL061500 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE ecologica', edge:'34 mm', fixing:'Clip tonde Cupra (2 ant.)', body:'SUV Coupé 5p', power:'Elettrica / VZ', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma TPE LHD per CUPRA Tavascan (2024+).', svg:'mat-rubber' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/rubber-floor-mats-for-cupra-tavascan' },
+        { id:'cu-tav-b1', brand:'Cupra', model:'Tavascan', gen:'KR', years:'2024–2026', code:'5FL061201A', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Incastro vano coupé', body:'SUV Coupé 5p', power:'Elettrica / VZ', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule originale CUPRA Tavascan per veicoli con doppio fondo.', svg:'tray-reversible' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/boot-tray-for-cupra-tavascan-with-double-floor' },
+
+        // --- SEAT ---
+        { id:'st-ibi-t1', brand:'Seat', model:'Ibiza', gen:'KJ', years:'2017–2026', code:'6F1061500 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'30 mm', fixing:'Clip tonde Seat (2 ant.)', body:'Berlina 5p', power:'MPI / TSI', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma nero LHD per Seat Ibiza 5 (6F) e Arona (KJ) dal 2017.', svg:'mat-rubber' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/seat-ibiza-5-6f-arona-rubber-floor-mats-black-rubber' },
+        { id:'st-ibi-b1', brand:'Seat', model:'Ibiza', gen:'KJ', years:'2017–2026', code:'6F0061201', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'38 mm', fixing:'Incastro su misura', body:'Berlina 5p', power:'MPI / TSI', bootConfig:'Piano alto / ruotino', criticalNote:'Vasca bordi alti Seat Ibiza (KJ, 2017+) senza doppio fondo. Reversibile: 6F0061210.', svg:'tray-rubber' , verified:true, sourceName:'SEAT Brochure Ufficiale (PDF)', sourceUrl:'https://countries.seat.com/content/dam/public/seat-website/myco/2130/car-shopping-tools/brochure-download/brochures/ibiza/other-shoppingtools-brochure-ibiza-specs-final-november-2020.pdf' },
+        { id:'st-aro-t1', brand:'Seat', model:'Arona', gen:'KJ7', years:'2018–2026', code:'6F1863011 LOE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 650 g/m²', edge:'8 mm cucito', fixing:'Clip tonde Seat (2 ant.)', body:'SUV compatto 5p', power:'TSI', bootConfig:'Abitacolo', criticalNote:'Set velour nero OEM condiviso Seat Ibiza 5 (6F) e Arona (KJ) dal 2017.', svg:'mat-velour' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/seat-ibiza-5-arona-genuine-floor-mats-velour-black' },
+        { id:'st-aro-b1', brand:'Seat', model:'Arona', gen:'KJ7', years:'2018–2026', code:'6F9061201C', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'42 mm', fixing:'Incastro doppio fondo', body:'SUV compatto 5p', power:'TSI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule semi-rigida originale SEAT Arona (KJ7).', svg:'tray-thermo' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/en/category/category/45/2049/DES' },
+        { id:'st-aro-b2', brand:'Seat', model:'Arona', gen:'KJ7', years:'2018–2026', code:'6F9061201B', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE flessibile', edge:'44 mm', fixing:'Incastro fondo inferiore', body:'SUV compatto 5p', power:'TSI', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Tappetino baule reversibile originale SEAT Arona. Versione foam: 6F9061201A.', svg:'tray-rubber' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/en/category/category/45/2049/DES' },
+        { id:'st-leon5f-t1', brand:'Seat', model:'Leon', gen:'5F', years:'2013–2020', code:'5F0061500 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'30 mm', fixing:'Clip tonde Seat (2 ant.)', body:'5p / SC / ST', power:'TSI / TDI', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma nero bordo 10 mm LHD (compatibile anche Leon Cupra 5F).', svg:'mat-rubber' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/xx/product/product/35/1237/3344' },
+        { id:'st-leon5f-b1', brand:'Seat', model:'Leon', gen:'5F', years:'2013–2020', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'40 mm', fixing:'Incastro 5p', body:'Berlina 5p', power:'TSI / TDI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Codice OEM vasca Seat Leon 5F berlina 5p non confermato online. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'st-leon5f-b2', brand:'Seat', model:'Leon', gen:'5F', years:'2013–2020', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'44 mm', fixing:'Incastro ST', body:'Sportstourer (ST)', power:'TSI / TDI', bootConfig:'Piano baule superiore (alto)', criticalNote:'Codice OEM vasca Seat Leon 5F Sportstourer (ST) non confermato online. Verificare su ETKA.', svg:'tray-thermo' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'st-leonkl-t1', brand:'Seat', model:'Leon', gen:'KL', years:'2020–2026', code:'5FB061500 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE alta densità', edge:'32 mm', fixing:'Clip tonde Seat (2 ant.)', body:'5p / Sportstourer', power:'TSI / TDI / e-HYBRID', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma TPE LHD. NON compatibile con versioni MHEV.', svg:'mat-rubber' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/xx/product/product/49/1237/4437' },
+        { id:'st-leonkl-b1', brand:'Seat', model:'Leon', gen:'KL', years:'2020–2026', code:'5FA061201', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'40 mm', fixing:'Incastro KL1', body:'Berlina 5p (KL1)', power:'TSI / TDI / mHEV', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca semi-rigida foam Leon KL 5p senza doppio fondo. NON compatibile PHEV.', svg:'tray-rubber' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/xx/category/category/48/2049/ZYX' },
+        { id:'st-leonkl-b2', brand:'Seat', model:'Leon', gen:'KL', years:'2020–2026', code:'5FE061201A', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Incastro KL8', body:'Sportstourer (KL8)', power:'TSI / TDI / mHEV', bootConfig:'Piano baule superiore (alto)', criticalNote:'Tappetino baule reversibile originale Leon KL Sportstourer. Rigida bordi alti: 5FE061201C.', svg:'tray-reversible' , verified:true, sourceName:'SEAT Brochure Ufficiale (PDF)', sourceUrl:'https://www.seat.com.mt/content/dam/public/seat-website/myco/2130/car-shopping-tools/brochure-download/brochures/new-seat-leon/other-shoppingtools-brochure-leon-specs-final-feb-2021.pdf' },
+        { id:'st-leonkl-b3', brand:'Seat', model:'Leon', gen:'KL', years:'2020–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'36 mm', fixing:'Incastro vano HV', body:'5p / Sportstourer', power:'e-HYBRID (PHEV)', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Codice vasca dedicato Seat Leon KL e-HYBRID (PHEV) non confermato online. Verificare su ETKA.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'st-ate-t1', brand:'Seat', model:'Ateca', gen:'KH', years:'2016–2026', code:'575061500 041', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE 3D', edge:'34 mm', fixing:'Clip tonde Seat (2 ant.)', body:'SUV 5p', power:'2WD / 4Drive', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma TPE LHD per Seat Ateca (KH).', svg:'mat-rubber' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/xx/product/product/50/1237/3941' },
+        { id:'st-ate-b1', brand:'Seat', model:'Ateca', gen:'KH', years:'2016–2026', code:'575061201A', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'46 mm', fixing:'Incastro SUV', body:'SUV 5p', power:'2WD / 4Drive', bootConfig:'Piano baule superiore (alto)', criticalNote:'Tappetino baule reversibile impermeabile condiviso Ateca KH (SEAT / CUPRA).', svg:'tray-thermo' , verified:true, sourceName:'CUPRA Official Shop', sourceUrl:'https://shop.cupraofficial.com/en-es/products/cupra-ateca-boot-mat' },
+        { id:'st-tar-t1', brand:'Seat', model:'Tarraco', gen:'KN', years:'2019–2026', code:'5FJ863011 LOE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 700 g/m²', edge:'8 mm nabukato', fixing:'Clip tonde Seat (2 ant.)', body:'SUV 5p / 7p', power:'TSI / TDI / e-HYBRID', bootConfig:'Abitacolo (1ª-2ª fila)', criticalNote:'Set 4 pz velour nero FR-Line originale per Seat Tarraco (KN, 2018+).', svg:'mat-velour' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/seat-tarraco-floor-mats-velour-black-fr-line-original' },
+        { id:'st-tar-b1', brand:'Seat', model:'Tarraco', gen:'KN', years:'2019–2026', code:'5FJ061201', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE pesante', edge:'46 mm', fixing:'Incastro vano 5p', body:'SUV 5 posti', power:'TSI / TDI / 4Drive', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Vasca baule originale SEAT Tarraco (KN) versione 5 posti.', svg:'tray-rubber' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/ie/category/category/46/2049' },
+        { id:'st-tar-b2', brand:'Seat', model:'Tarraco', gen:'KN', years:'2019–2026', code:'5FJ061201B', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Incastro piega 3ª fila', body:'SUV 7p / PHEV', power:'7 posti / e-HYBRID', bootConfig:'3ª fila chiusa / fondo HV', criticalNote:'Tappetino reversibile Tarraco. Non compatibile con 7 posti con 3a fila in uso.', svg:'tray-reversible' , verified:true, sourceName:'SEAT Accessories Official', sourceUrl:'https://www.seataccesoriescatalogue.net/ie/category/category/46/2049' },
+
+        // --- NISSAN ---
+        { id:'ni-mic-t1', brand:'Nissan', model:'Micra', gen:'K14', years:'2017–2025', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE inodore', edge:'28 mm', fixing:'Clip a perno Nissan (2 ant. guida)', body:'Berlina 5p', power:'IG-T', bootConfig:'Abitacolo', criticalNote:'Solo codice RHD confermato online (KE7585F001). Verificare codice EU LHD su catalogo Nissan.', svg:'mat-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-mic-b1', brand:'Nissan', model:'Micra', gen:'K14', years:'2017–2025', code:'KE9655F0S0', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE flessibile', edge:'36 mm', fixing:'Incastro su misura', body:'Berlina 5p', power:'IG-T', bootConfig:'Piano baule standard', criticalNote:'Tappetino baule reversibile tessuto/gomma originale Nissan Micra K14 (2017–2023).', svg:'tray-rubber' , verified:true, sourceName:'Nissan UK Official', sourceUrl:'https://shop.nissan.co.uk/products/nissan-micra-k14fr-reversible-trunkliner-ke9655f0s0' },
+        { id:'ni-j15-t1', brand:'Nissan', model:'Juke', gen:'F15', years:'2010–2019', code:'KE7481K089', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE lavabile', edge:'30 mm', fixing:'Clip a perno Nissan', body:'SUV compatto 5p', power:'Benzina / dCi', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma originale Nissan Juke F15.', svg:'mat-rubber' , verified:true, sourceName:'Catalogo OEM Nissan / eBay', sourceUrl:'https://www.ebay.com/itm/123982142675' },
+        { id:'ni-j15-b1', brand:'Nissan', model:'Juke', gen:'F15', years:'2010–2019', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'38 mm', fixing:'Incastro vano F15', body:'SUV compatto 5p', power:'Benzina / dCi', bootConfig:'Piano baule superiore', criticalNote:'Codice OEM vasca Nissan Juke F15 non confermato online. Verificare su catalogo Nissan con VIN.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-j16-t1', brand:'Nissan', model:'Juke', gen:'F16', years:'2019–2026', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour PA 680 g/m²', edge:'8 mm cucito', fixing:'Clip a perno Nissan', body:'SUV compatto 5p', power:'DIG-T / Hybrid', bootConfig:'Abitacolo', criticalNote:'Solo codice RHD confermato online (KE7556P080). Verificare codice EU LHD su catalogo Nissan.', svg:'mat-velour' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-j16-b1', brand:'Nissan', model:'Juke', gen:'F16', years:'2022–2026', code:'KE9656P0S0', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'42 mm', fixing:'Incastro piano Hybrid', body:'SUV compatto 5p', power:'Full Hybrid', bootConfig:'Fondo rialzato batteria HV', criticalNote:'Tappetino reversibile velour/gomma Nissan Juke F16 (2019–2024). Verificare compatibilità Hybrid.', svg:'tray-thermo' , verified:true, sourceName:'Nissan UK Official', sourceUrl:'https://shop.nissan.co.uk/products/nissan-juke-f16e-reversible-trunkliner-2wd-on-luggage-board-4wd-ke9656p0s0' },
+        { id:'ni-q11-t1', brand:'Nissan', model:'Qashqai', gen:'J11', years:'2014–2021', code:'KE7484E289', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE 3D', edge:'34 mm', fixing:'Clip a perno Nissan (2 ant.)', body:'SUV 5p', power:'DIG-T / dCi', bootConfig:'Abitacolo', criticalNote:'Set 4 pz gomma nero con logo Qashqai per J11 (2013–2021).', svg:'mat-rubber' , verified:true, sourceName:'RS Original Carsupply', sourceUrl:'https://rs-original-carsupply.eu/en/genuine-nissan-qashqai-j11-rubber-floor-mats-black-set-of-4' },
+        { id:'ni-q11-b1', brand:'Nissan', model:'Qashqai', gen:'J11', years:'2014–2021', code:'KE9654E0S0', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'44 mm', fixing:'Incastro pannelli alti', body:'SUV 5p', power:'DIG-T / dCi', bootConfig:'Piano baule superiore (alto)', criticalNote:'Vasca baule flessibile Nissan Qashqai J11 (2014–2021). Solo con sistema Flexi-Board.', svg:'tray-thermo' , verified:true, sourceName:'Nissan UK Official', sourceUrl:'https://shop.nissan.co.uk/products/nissan-qashqai-j11e-b-soft-trunkliner-ke9654e0s0' },
+        { id:'ni-q12-t1', brand:'Nissan', model:'Qashqai', gen:'J12', years:'2021–2026', code:'KE7486U000', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE pesante', edge:'35 mm', fixing:'Clip a perno Nissan (2 ant.)', body:'SUV 5p', power:'Mild Hybrid / e-POWER', bootConfig:'Abitacolo', criticalNote:'Set gomma originale nero per Nissan Qashqai J12 (2021+).', svg:'mat-rubber' , verified:true, sourceName:'Skandi Motors / NissanSklep', sourceUrl:'https://shop.skandimotors.lv/product-page/gumijas-pakl%C4%81ju-komplekts-qashqai-2021' },
+        { id:'ni-q12-b1', brand:'Nissan', model:'Qashqai', gen:'J12', years:'2021–2026', code:'KE9656U0S0', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'46 mm', fixing:'Incastro divisori alti', body:'SUV 5p', power:'Mild Hybrid / e-POWER', bootConfig:'Piano baule superiore (alto)', criticalNote:'Tappetino reversibile Qashqai J12 (2021+). Solo con luggage board; NON compatibile Acenta.', svg:'tray-thermo' , verified:true, sourceName:'Nissan UK Official', sourceUrl:'https://shop.nissan.co.uk/products/nissan-reversible-trunkliner-all-new-qashqai-2021-ke9656u0s0' },
+        { id:'ni-q12-b2', brand:'Nissan', model:'Qashqai', gen:'J12', years:'2021–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE lavabile', edge:'44 mm', fixing:'Incastro fondo basso', body:'SUV 5p', power:'Mild Hybrid', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Codice specifico per piano baule inferiore Qashqai J12 non confermato online.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-x32-t1', brand:'Nissan', model:'X-Trail', gen:'T32', years:'2014–2022', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE Heavy-Duty', edge:'36 mm', fixing:'Clip a perno Nissan', body:'SUV 5p / 7p', power:'DIG-T / dCi / 4x4', bootConfig:'Abitacolo (1ª-2ª fila)', criticalNote:'Solo codice RHD confermato online (KE7584B089). Verificare codice EU LHD su catalogo Nissan.', svg:'mat-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-x32-b1', brand:'Nissan', model:'X-Trail', gen:'T32', years:'2014–2022', code:'KE9654C5S0', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE antiscivolo', edge:'46 mm', fixing:'Incastro vano 5p', body:'SUV 5 posti', power:'DIG-T / dCi', bootConfig:'Solo 5 posti', criticalNote:'Vasca baule flessibile in gomma originale Nissan X-Trail T32 solo 5 posti.', svg:'tray-rubber' , verified:true, sourceName:'Nissan UK Official', sourceUrl:'https://shop.nissan.co.uk/products/nissan-x-trail-t32-trunkliner-soft-type-5-seats-ke9654c5s0' },
+        { id:'ni-x33-t1', brand:'Nissan', model:'X-Trail', gen:'T33', years:'2022–2026', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE rinforzata', edge:'36 mm', fixing:'Clip a perno Nissan', body:'SUV 5p / 7p', power:'e-POWER / e-4ORCE', bootConfig:'Abitacolo (1ª-2ª fila)', criticalNote:'Solo codice RHD confermato online (KE7586RE00). Verificare codice EU LHD su catalogo Nissan.', svg:'mat-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-x33-b1', brand:'Nissan', model:'X-Trail', gen:'T33', years:'2022–2026', code:'KE9656R0S0', group:'Vasche', type:'Vasca baule termoformata', material:'PE/ABS + pad TPE', edge:'50 mm', fixing:'Incastro integrale 5p', body:'SUV 5 posti', power:'e-POWER / e-4ORCE', bootConfig:'Solo 5 posti (piano alto)', criticalNote:'Tappetino baule reversibile originale Nissan X-Trail T33 (2022+).', svg:'tray-thermo' , verified:true, sourceName:'Catalogo OEM Nissan / eBay', sourceUrl:'https://www.ebay.com/p/6062408439' },
+        { id:'ni-x33-b2', brand:'Nissan', model:'X-Trail', gen:'T33', years:'2022–2026', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm flessibile', fixing:'Incastro 3ª fila chiusa', body:'SUV 7 posti', power:'e-POWER / e-4ORCE', bootConfig:'7 posti (3ª fila abbattuta)', criticalNote:'Codice specifico X-Trail T33 7 posti (3a fila abbattuta) non confermato separatamente.', svg:'tray-reversible' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-ari-t1', brand:'Nissan', model:'Ariya', gen:'FE0', years:'2022–2026', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in tessuto-velour', material:'Velour riciclato 720 g/m²', edge:'8 mm nabukato', fixing:'Clip a perno Nissan', body:'SUV Coupé 5p', power:'Elettrica 2WD / e-4ORCE', bootConfig:'Abitacolo', criticalNote:'Codice OEM EU LHD non confermato online. Verificare su catalogo ufficiale Nissan.', svg:'mat-velour' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-ari-b1', brand:'Nissan', model:'Ariya', gen:'FE0', years:'2022–2026', code:'KE9655M0S0', group:'Vasche', type:'Vasca baule reversibile', material:'Velour / gomma TPE', edge:'10 mm morbido', fixing:'Incastro su misura', body:'SUV Coupé 5p', power:'2WD / e-4ORCE', bootConfig:'Piano baule superiore (alto)', criticalNote:'Tappetino baule reversibile originale Nissan Ariya (FE0).', svg:'tray-reversible' , verified:true, sourceName:'Vospers Parts (Nissan)', sourceUrl:'https://vospersparts.com/products/genuine-nissan-ariya-reversible-boot-liner-ke9655m0s0-new' },
+        { id:'ni-leaf-t1', brand:'Nissan', model:'Leaf', gen:'ZE1', years:'2018–2025', code:'DA VERIFICARE', group:'Tappeti', type:'Tappeti in gomma', material:'Gomma TPE riciclabile', edge:'30 mm', fixing:'Clip a perno Nissan', body:'Berlina 5p', power:'Elettrica (40/62 kWh)', bootConfig:'Abitacolo', criticalNote:'Codice gomma EU LHD non confermato online (solo codici USA tappeto). Verificare su catalogo Nissan.', svg:'mat-rubber' , verified:false, sourceName:'', sourceUrl:'' },
+        { id:'ni-leaf-b1', brand:'Nissan', model:'Leaf', gen:'ZE1', years:'2018–2025', code:'DA VERIFICARE', group:'Vasche', type:'Vasca baule in gomma', material:'Gomma TPE elastica', edge:'42 mm', fixing:'Incastro fondo baule', body:'Berlina 5p', power:'Elettrica (40/62 kWh)', bootConfig:'Piano baule inferiore (basso)', criticalNote:'Codice OEM vasca Nissan Leaf ZE1 non confermato online. Verificare su catalogo Nissan.', svg:'tray-rubber' , verified:false, sourceName:'', sourceUrl:'' }
+      ];
+
+      // State
+      const state = {
+        mode: 'vehicle', // 'vehicle' | 'vin'
+        view: 'table',   // 'table' | 'cards'
+        brand: 'Tutti',
+        modelKey: 'Tutti',
+        gen: 'Tutti',
+        variant: 'Tutti',
+        typeFilter: 'Tutti',
+        keyword: '',
+        activeVin: null
+      };
+
+      const el = {
+        tabVehicle: document.getElementById('tabVehicle'),
+        tabVin: document.getElementById('tabVin'),
+        paneVehicle: document.getElementById('paneVehicle'),
+        paneVin: document.getElementById('paneVin'),
+        brandSelect: document.getElementById('brandSelect'),
+        modelSelect: document.getElementById('modelSelect'),
+        genSelect: document.getElementById('genSelect'),
+        variantSelect: document.getElementById('variantSelect'),
+        resetVehicleBtn: document.getElementById('resetVehicleBtn'),
+        vehicleNote: document.getElementById('vehicleNote'),
+        vinForm: document.getElementById('vinForm'),
+        vinInput: document.getElementById('vinInput'),
+        vinClearBtn: document.getElementById('vinClearBtn'),
+        vinCounter: document.getElementById('vinCounter'),
+        vinMsg: document.getElementById('vinMsg'),
+        vinResultWrap: document.getElementById('vinResultWrap'),
+        codeInput: document.getElementById('codeInput'),
+        codeClearBtn: document.getElementById('codeClearBtn'),
+        typeFilterSelect: document.getElementById('typeFilterSelect'),
+        viewTableBtn: document.getElementById('viewTableBtn'),
+        viewCardsBtn: document.getElementById('viewCardsBtn'),
+        countSummary: document.getElementById('countSummary'),
+        activeChips: document.getElementById('activeChips'),
+        resultsContainer: document.getElementById('resultsContainer'),
+        overlay: document.getElementById('overlay'),
+        detailModal: document.getElementById('detailModal'),
+        closeModalBtn: document.getElementById('closeModalBtn'),
+        modalCloseFoot: document.getElementById('modalCloseFoot'),
+        modalBadges: document.getElementById('modalBadges'),
+        modalTitle: document.getElementById('modalTitle'),
+        modalSvg: document.getElementById('modalSvg'),
+        modalCode: document.getElementById('modalCode'),
+        modalCopyBtn: document.getElementById('modalCopyBtn'),
+        modalCritWrap: document.getElementById('modalCritWrap'),
+        modalSpecTable: document.getElementById('modalSpecTable'),
+        toast: document.getElementById('toast')
+      };
+
+      let toastTimer = null;
+      function showToast(msg) {
+        el.toast.textContent = msg;
+        el.toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.toast.classList.remove('show'), 2200);
+      }
+
+      function slug(brand) {
+        if (brand === 'Cupra') return 'cupra';
+        if (brand === 'Seat') return 'seat';
+        if (brand === 'Nissan') return 'nissan';
+        return 'vw';
+      }
+
+      function brandShort(brand) {
+        return brand === 'Volkswagen' ? 'VW' : brand;
+      }
+
+      function makeModelKey(brand, name) {
+        return brand + '|' + name;
+      }
+
+      function copyText(text, triggerBtn) {
+        const done = () => {
+          showToast('Codice copiato: ' + text);
+          if (triggerBtn) {
+            const orig = triggerBtn.textContent;
+            triggerBtn.classList.add('copied');
+            triggerBtn.textContent = '✓ Copiato';
+            setTimeout(() => {
+              triggerBtn.classList.remove('copied');
+              triggerBtn.textContent = orig;
+            }, 1300);
+          }
+        };
+        const fallback = () => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); } catch (e) { showToast('Copia manuale: ' + text); }
+          document.body.removeChild(ta);
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+          fallback();
+        }
+      }
+
+      function svgIllustration(variant, brand) {
+        const accent = brand === 'Cupra' ? '#e09662' : brand === 'Seat' ? '#ff7159' : brand === 'Nissan' ? '#fb7185' : '#4c9aff';
+        const base = '#1e293b';
+        const groove = '#334155';
+        const label = brand === 'Cupra' ? 'CUPRA' : brand === 'Seat' ? 'SEAT' : brand === 'Nissan' ? 'NISSAN' : 'VW';
+
+        if (variant === 'mat-rubber') {
+          return `<svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 18 C16 13 21 10 28 10 L68 10 C74 10 79 13 80 18 L88 46 L88 94 C88 99 83 102 77 102 L26 102 C20 102 16 98 16 92 Z" fill="${base}" stroke="${accent}" stroke-width="2.5"/>
+            <path d="M25 28 H74 M25 42 H78 M25 56 H80 M25 70 H80 M25 84 H77" stroke="${groove}" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="36" cy="92" r="3.5" fill="#0f172a" stroke="${accent}" stroke-width="1.8"/>
+            <circle cx="68" cy="92" r="3.5" fill="#0f172a" stroke="${accent}" stroke-width="1.8"/>
+            <path d="M102 18 C102 13 107 10 114 10 L154 10 C160 10 165 13 166 18 L168 92 C168 98 164 102 158 102 L110 102 C104 102 100 98 100 92 Z" fill="${base}" stroke="${accent}" stroke-width="2.5"/>
+            <path d="M110 28 H158 M110 42 H159 M110 56 H159 M110 70 H159 M110 84 H157" stroke="${groove}" stroke-width="3" stroke-linecap="round"/>
+            <rect x="178" y="12" width="30" height="40" rx="5" fill="${base}" stroke="${accent}" stroke-width="2"/>
+            <rect x="178" y="60" width="30" height="40" rx="5" fill="${base}" stroke="${accent}" stroke-width="2"/>
+          </svg>`;
+        }
+        if (variant === 'mat-velour') {
+          return `<svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 18 C16 13 21 10 28 10 L68 10 C74 10 79 13 80 18 L88 46 L88 94 C88 99 83 102 77 102 L26 102 C20 102 16 98 16 92 Z" fill="#334155" stroke="${accent}" stroke-width="2.8"/>
+            <rect x="28" y="34" width="42" height="28" rx="4" fill="#1e293b"/>
+            <text x="52" y="79" text-anchor="middle" fill="#f8fafc" font-size="8" font-weight="800" font-family="sans-serif" letter-spacing="0.8">${label}</text>
+            <path d="M102 18 C102 13 107 10 114 10 L154 10 C160 10 165 13 166 18 L168 92 C168 98 164 102 158 102 L110 102 C104 102 100 98 100 92 Z" fill="#334155" stroke="${accent}" stroke-width="2.8"/>
+            <rect x="178" y="12" width="30" height="40" rx="5" fill="#334155" stroke="${accent}" stroke-width="2"/>
+            <rect x="178" y="60" width="30" height="40" rx="5" fill="#334155" stroke="${accent}" stroke-width="2"/>
+          </svg>`;
+        }
+        if (variant === 'tray-thermo') {
+          return `<svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M18 22 L46 10 L174 10 L202 22 L208 88 C208 96 201 102 191 102 L29 102 C19 102 12 96 12 88 Z" fill="#0f172a" stroke="${accent}" stroke-width="2.8"/>
+            <path d="M30 30 L52 21 L168 21 L190 30 L194 84 C194 89 189 92 182 92 L38 92 C31 92 26 89 26 84 Z" fill="${base}" stroke="#475569" stroke-width="1.5"/>
+            <rect x="52" y="34" width="116" height="46" rx="6" fill="#334155" stroke="${accent}" stroke-width="1.6"/>
+            <path d="M64 46 H156 M64 56 H156 M64 66 H156" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+          </svg>`;
+        }
+        if (variant === 'tray-reversible') {
+          return `<svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M18 22 L46 12 L110 12 L110 96 L30 96 C20 96 12 90 12 82 Z" fill="#475569" stroke="${accent}" stroke-width="2.4"/>
+            <text x="64" y="57" text-anchor="middle" fill="#fff" font-size="9" font-weight="800" font-family="sans-serif">VELOUR</text>
+            <path d="M110 12 L174 12 L202 22 L208 82 C208 90 200 96 190 96 L110 96 Z" fill="${base}" stroke="${accent}" stroke-width="2.4"/>
+            <path d="M122 32 H186 M122 46 H190 M122 68 H192 M122 80 H190" stroke="${groove}" stroke-width="3" stroke-linecap="round"/>
+            <line x1="110" y1="10" x2="110" y2="99" stroke="${accent}" stroke-width="2" stroke-dasharray="3 2"/>
+          </svg>`;
+        }
+        return `<svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 22 L46 12 L174 12 L200 22 L206 86 C206 95 199 100 188 100 L32 100 C21 100 14 95 14 86 Z" fill="${base}" stroke="${accent}" stroke-width="2.6"/>
+          <path d="M36 34 H184 M34 48 H186 M32 62 H188 M32 76 H188 M34 88 H186" stroke="${groove}" stroke-width="3.2" stroke-linecap="round"/>
+          <rect x="78" y="46" width="64" height="28" rx="5" fill="none" stroke="${accent}" stroke-width="1.4" opacity="0.8"/>
+        </svg>`;
+      }
+
+      // Dynamic Dropdown Population (1 -> 2 -> 3 -> 4)
+      function populateModels() {
+        const list = MODELS.filter(m => state.brand === 'Tutti' || m.brand === state.brand);
+        el.modelSelect.innerHTML = '<option value="Tutti">Tutti i modelli</option>' +
+          list.map(m => `<option value="${makeModelKey(m.brand, m.name)}">${brandShort(m.brand)} ${m.name}</option>`).join('');
+        if (list.some(m => makeModelKey(m.brand, m.name) === state.modelKey)) {
+          el.modelSelect.value = state.modelKey;
+        } else {
+          state.modelKey = 'Tutti';
+          el.modelSelect.value = 'Tutti';
+        }
+      }
+
+      function populateGens() {
+        if (state.modelKey === 'Tutti') {
+          el.genSelect.innerHTML = '<option value="Tutti">Tutte le generazioni</option>';
+          el.genSelect.disabled = true;
+          state.gen = 'Tutti';
+          return;
+        }
+        el.genSelect.disabled = false;
+        const [b, name] = state.modelKey.split('|');
+        const m = MODELS.find(x => x.brand === b && x.name === name);
+        if (!m) return;
+        el.genSelect.innerHTML = (m.gens.length > 1 ? '<option value="Tutti">Tutte le generazioni</option>' : '') +
+          m.gens.map(g => `<option value="${g.code}">${g.label}</option>`).join('');
+        if (m.gens.length === 1) {
+          state.gen = m.gens[0].code;
+          el.genSelect.value = state.gen;
+        } else if (m.gens.some(g => g.code === state.gen)) {
+          el.genSelect.value = state.gen;
+        } else {
+          state.gen = 'Tutti';
+          el.genSelect.value = 'Tutti';
+        }
+      }
+
+      function populateVariants() {
+        const base = getFilteredProducts(true); // ignore current variant filter
+        const set = new Set();
+        base.forEach(item => {
+          if (item.group === 'Vasche' && item.bootConfig && item.bootConfig !== 'Abitacolo') {
+            set.add(item.bootConfig);
+          }
+          if (item.power) set.add(item.power);
+          if (item.body) set.add(item.body);
+        });
+        const opts = Array.from(set).sort((a, b) => a.localeCompare(b, 'it'));
+        el.variantSelect.innerHTML = '<option value="Tutti">Tutte le varianti / baule</option>' +
+          opts.map(v => `<option value="${v}">${v}</option>`).join('');
+        if (opts.includes(state.variant)) {
+          el.variantSelect.value = state.variant;
+        } else {
+          state.variant = 'Tutti';
+          el.variantSelect.value = 'Tutti';
+        }
+      }
+
+      function updateVehicleNote() {
+        if (state.modelKey === 'Tutti') {
+          el.vehicleNote.innerHTML = '<span>ℹ</span><span>Seleziona i passaggi <strong>1 → 4</strong> per isolare rapidamente i codici compatibili suddivisi tra <strong>Tappeti Abitacolo</strong> e <strong>Vasche Baule</strong>.</span>';
+          return;
+        }
+        const [b, name] = state.modelKey.split('|');
+        const m = MODELS.find(x => x.brand === b && x.name === name);
+        if (!m) return;
+        const g = (state.gen !== 'Tutti' ? m.gens.find(x => x.code === state.gen) : m.gens[0]) || m.gens[0];
+        el.vehicleNote.innerHTML = `<span>⚠</span><span><strong>Nota tecnica (${m.brand} ${m.name} — ${g.code}):</strong> ${g.note}</span>`;
+      }
+
+      // Filtering
+      function getFilteredProducts(ignoreVariant = false) {
+        const kw = state.keyword.trim().toLowerCase();
+        return P.filter(item => {
+          if (state.brand !== 'Tutti' && item.brand !== state.brand) return false;
+          if (state.modelKey !== 'Tutti') {
+            const [b, name] = state.modelKey.split('|');
+            if (item.brand !== b || item.model !== name) return false;
+          }
+          if (state.gen !== 'Tutti' && item.gen !== state.gen) return false;
+          if (!ignoreVariant && state.variant !== 'Tutti') {
+            if (item.bootConfig !== state.variant && item.power !== state.variant && item.body !== state.variant) {
+              return false;
+            }
+          }
+          if (state.typeFilter !== 'Tutti' && item.type !== state.typeFilter) return false;
+          if (kw) {
+            const hay = [
+              item.brand, item.model, item.gen, item.years, item.code,
+              item.type, item.material, item.fixing, item.body, item.power,
+              item.bootConfig, item.criticalNote
+            ].join(' ').toLowerCase();
+            if (!hay.includes(kw)) return false;
+          }
+          return true;
+        });
+      }
+
+      function renderActiveChips() {
+        const chips = [];
+        if (state.brand !== 'Tutti') chips.push({ label: state.brand, clear: () => { state.brand = 'Tutti'; state.modelKey = 'Tutti'; state.gen = 'Tutti'; state.variant = 'Tutti'; } });
+        if (state.modelKey !== 'Tutti') {
+          const [b, n] = state.modelKey.split('|');
+          chips.push({ label: `${brandShort(b)} ${n}`, clear: () => { state.modelKey = 'Tutti'; state.gen = 'Tutti'; state.variant = 'Tutti'; } });
+        }
+        if (state.gen !== 'Tutti') chips.push({ label: `Gen. ${state.gen}`, clear: () => { state.gen = 'Tutti'; state.variant = 'Tutti'; } });
+        if (state.variant !== 'Tutti') chips.push({ label: state.variant, clear: () => { state.variant = 'Tutti'; } });
+        if (state.typeFilter !== 'Tutti') chips.push({ label: state.typeFilter, clear: () => { state.typeFilter = 'Tutti'; } });
+        if (state.keyword.trim()) chips.push({ label: `"${state.keyword.trim()}"`, clear: () => { state.keyword = ''; el.codeInput.value = ''; } });
+
+        el.activeChips.innerHTML = '';
+        chips.forEach(c => {
+          const sp = document.createElement('span');
+          sp.className = 'active-chip';
+          sp.innerHTML = `${c.label} <button type="button" aria-label="Rimuovi filtro">×</button>`;
+          sp.querySelector('button').addEventListener('click', () => {
+            c.clear();
+            syncControls();
+            render();
+          });
+          el.activeChips.appendChild(sp);
+        });
+      }
+
+      function renderTableSection(title, cls, items) {
+        const rows = items.map(item => {
+          const bSlug = slug(item.brand);
+          return `
+            <tr class="brand-row-${bSlug}" data-open-id="${item.id}">
+              <td class="code-cell">
+                <span class="oem-code">${item.code}</span>
+                <button type="button" class="btn-copy-code" data-copy="${item.code}" title="Copia codice riferimento" ${item.code === 'DA VERIFICARE' ? 'disabled' : ''}>Copia</button>
+                <div><span class="ver-badge ${item.verified ? 'ok' : 'warn'}">${item.verified ? '✓ Verificato' : '⚠ Da verificare'}</span></div>
+              </td>
+              <td>
+                <div style="display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin-bottom:3px;">
+                  <span class="badge badge-${bSlug}">${brandShort(item.brand)}</span>
+                  <strong>${item.model}</strong>
+                  <span class="badge badge-platform">${item.gen}</span>
+                </div>
+                <span style="font-size:11.5px;color:var(--muted);">${item.years} • ${item.body}</span>
+              </td>
+              <td>
+                <strong style="color:var(--ink);">${item.type}</strong>
+                <div style="font-size:11.5px;color:var(--muted);">${item.material}</div>
+              </td>
+              <td>
+                <div><strong>${item.edge}</strong></div>
+                <div style="font-size:11.5px;color:var(--muted);">${item.fixing}</div>
+              </td>
+              <td>
+                <div><strong>${item.power}</strong></div>
+                ${item.group === 'Vasche' ? `<div style="margin-top:2px;"><span class="badge badge-neutral">${item.bootConfig}</span></div>` : `<div style="font-size:11px;color:var(--muted);">Abitacolo</div>`}
+              </td>
+              <td style="min-width:210px;">
+                <span class="crit-note">${item.criticalNote}</span>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        return `
+          <section class="catalog-section">
+            <div class="section-head ${cls}">
+              <h2 class="section-title">${title}</h2>
+              <span class="section-count">${items.length} ${items.length === 1 ? 'articolo' : 'articoli'}</span>
+            </div>
+            <div class="table-wrap">
+              <table class="parts-table">
+                <thead>
+                  <tr>
+                    <th>Codice (es.)</th>
+                    <th>Veicolo / Gen. / Anni</th>
+                    <th>Tipologia &amp; Materiale</th>
+                    <th>Bordo / Fissaggio</th>
+                    <th>Motorizzazione / Baule</th>
+                    <th>Note critiche compatibilità</th>
+                  </tr>
+                </thead>
+                <tbody>${rows}</tbody>
+              </table>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderCardSection(title, cls, items) {
+        const cards = items.map(item => {
+          const bSlug = slug(item.brand);
+          return `
+            <article class="part-card ${bSlug}" data-open-id="${item.id}">
+              <div class="card-top">
+                <div style="display:flex;gap:4px;align-items:center;flex-wrap:wrap;">
+                  <span class="badge badge-${bSlug}">${brandShort(item.brand)}</span>
+                  <span class="badge badge-platform">${item.gen}</span>
+                  <span class="badge badge-neutral">${item.years}</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="ver-badge ${item.verified ? 'ok' : 'warn'}" style="margin-top:0;">${item.verified ? '✓ Verificato' : '⚠ Da verificare'}</span>
+                  <button type="button" class="btn-copy-code" data-copy="${item.code}" ${item.code === 'DA VERIFICARE' ? 'disabled' : ''}>Copia</button>
+                </div>
+              </div>
+              <h3 class="card-title">${item.model} — ${item.type}</h3>
+              <div class="card-svg-strip">
+                <div>
+                  <span class="oem-code">${item.code}</span>
+                  <div style="font-size:11px;color:var(--muted);">${item.body} • ${item.power}</div>
+                </div>
+                ${svgIllustration(item.svg, item.brand)}
+              </div>
+              <div class="card-specs-mini">
+                <div><span>Materiale</span><strong>${item.material}</strong></div>
+                <div><span>Bordo</span><strong>${item.edge}</strong></div>
+                <div><span>Fissaggio</span><strong>${item.fixing}</strong></div>
+                <div><span>Config.</span><strong>${item.bootConfig}</strong></div>
+              </div>
+              <span class="crit-note">${item.criticalNote}</span>
+            </article>
+          `;
+        }).join('');
+
+        return `
+          <section class="catalog-section">
+            <div class="section-head ${cls}">
+              <h2 class="section-title">${title}</h2>
+              <span class="section-count">${items.length} ${items.length === 1 ? 'articolo' : 'articoli'}</span>
+            </div>
+            <div class="cards-wrap">${cards}</div>
+          </section>
+        `;
+      }
+
+      function render() {
+        const list = getFilteredProducts();
+        const mats = list.filter(x => x.group === 'Tappeti');
+        const boots = list.filter(x => x.group === 'Vasche');
+
+        el.countSummary.innerHTML = `<strong>${list.length}</strong> articoli trovati (${mats.length} tappeti • ${boots.length} vasche baule)`;
+        renderActiveChips();
+
+        if (list.length === 0) {
+          el.resultsContainer.innerHTML = `
+            <div class="empty-state">
+              <h3>Nessun articolo corrisponde ai criteri selezionati</h3>
+              <p>Azzera un filtro o prova a cercare per codice piattaforma (es. <code>5G</code>, <code>CD</code>, <code>KL</code>, <code>J12</code>).</p>
+              <button type="button" class="btn btn-primary" id="emptyResetBtn">Mostra tutto il catalogo</button>
+            </div>
+          `;
+          document.getElementById('emptyResetBtn').addEventListener('click', resetAll);
+          return;
+        }
+
+        let html = '';
+        if (mats.length > 0) {
+          html += state.view === 'table'
+            ? renderTableSection('Tappeti Abitacolo', 'mats', mats)
+            : renderCardSection('Tappeti Abitacolo', 'mats', mats);
+        }
+        if (boots.length > 0) {
+          html += state.view === 'table'
+            ? renderTableSection('Vasche Baule', 'boot', boots)
+            : renderCardSection('Vasche Baule', 'boot', boots);
+        }
+
+        el.resultsContainer.innerHTML = html;
+
+        // Delegate copy vs row open cleanly
+        el.resultsContainer.querySelectorAll('[data-copy]').forEach(btn => {
+          btn.addEventListener('click', e => {
+            e.stopPropagation();
+            copyText(btn.dataset.copy, btn);
+          });
+        });
+
+        el.resultsContainer.querySelectorAll('[data-open-id]').forEach(row => {
+          row.addEventListener('click', () => openModal(row.dataset.openId));
+        });
+      }
+
+      function syncControls() {
+        el.brandSelect.value = state.brand;
+        populateModels();
+        populateGens();
+        populateVariants();
+        el.typeFilterSelect.value = state.typeFilter;
+        el.codeInput.value = state.keyword;
+        updateVehicleNote();
+      }
+
+      function resetAll() {
+        state.brand = 'Tutti';
+        state.modelKey = 'Tutti';
+        state.gen = 'Tutti';
+        state.variant = 'Tutti';
+        state.typeFilter = 'Tutti';
+        state.keyword = '';
+        syncControls();
+        render();
+      }
+
+      // Technical Detail Modal
+      let currentModalCode = '';
+      function openModal(id) {
+        const item = P.find(x => x.id === id);
+        if (!item) return;
+        const bSlug = slug(item.brand);
+        currentModalCode = item.code;
+
+        el.modalBadges.innerHTML = `
+          <span class="badge badge-${bSlug}">${item.brand}</span>
+          <span class="badge badge-platform">${item.gen}</span>
+          <span class="badge badge-neutral">${item.group === 'Vasche' ? 'Vasca Baule' : 'Tappeti Abitacolo'}</span>
+          <span class="ver-badge ${item.verified ? 'ok' : 'warn'}" style="margin-top:0;">${item.verified ? '✓ Verificato OEM' : '⚠ Da verificare'}</span>
+        `;
+        el.modalTitle.textContent = `${item.model} (${item.years}) — ${item.type}`;
+        el.modalSvg.innerHTML = svgIllustration(item.svg, item.brand);
+        el.modalCode.textContent = item.code;
+        el.modalCritWrap.innerHTML = `<span class="crit-note" style="font-size:12px;padding:7px 9px;"><strong>Nota critica:</strong> ${item.criticalNote}</span>`;
+
+        el.modalSpecTable.innerHTML = `
+          <tr><th>Stato verifica</th><td>${item.verified ? `<span class="ver-badge ok" style="margin-top:0;">✓ Verificato OEM</span>` : `<span class="ver-badge warn" style="margin-top:0;">⚠ Da verificare su ETKA / catalogo</span>`}</td></tr>
+          ${item.verified && item.sourceUrl ? `<tr><th>Fonte verificata</th><td><a class="source-link" href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer">${item.sourceName} ↗</a></td></tr>` : ''}
+          <tr><th>Marca / Modello</th><td>${item.brand} ${item.model}</td></tr>
+          <tr><th>Generazione / Piattaforma</th><td>${item.gen} (${item.years})</td></tr>
+          <tr><th>Carrozzeria</th><td>${item.body}</td></tr>
+          <tr><th>Motorizzazione / Trazione</th><td>${item.power}</td></tr>
+          <tr><th>Configurazione baule / posti</th><td>${item.bootConfig}</td></tr>
+          <tr><th>Tipologia</th><td>${item.type}</td></tr>
+          <tr><th>Materiale</th><td>${item.material}</td></tr>
+          <tr><th>Altezza bordo</th><td>${item.edge}</td></tr>
+          <tr><th>Sistema di fissaggio</th><td>${item.fixing}</td></tr>
+        `;
+
+        el.overlay.classList.add('open');
+        el.detailModal.classList.add('open');
+      }
+
+      function closeModal() {
+        el.overlay.classList.remove('open');
+        el.detailModal.classList.remove('open');
+      }
+
+      // VIN Decoder
+      function sanitizeVin(v) {
+        return v.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 17);
+      }
+
+      function updateVinCounter() {
+        const clean = sanitizeVin(el.vinInput.value);
+        if (el.vinInput.value !== clean) el.vinInput.value = clean;
+        el.vinCounter.textContent = `${clean.length}/17`;
+        if (clean.length === 0) {
+          el.vinCounter.className = 'vin-counter';
+          el.vinMsg.className = 'vin-msg';
+          el.vinMsg.textContent = 'Inserisci 17 caratteri alfanumerici (escluse lettere I, O, Q).';
+        } else if (/[IOQ]/.test(clean)) {
+          el.vinCounter.className = 'vin-counter invalid';
+          el.vinMsg.className = 'vin-msg err';
+          el.vinMsg.textContent = 'Caratteri non validi: I, O, Q non ammessi nello standard ISO 3779.';
+        } else if (clean.length < 17) {
+          el.vinCounter.className = 'vin-counter';
+          el.vinMsg.className = 'vin-msg';
+          el.vinMsg.textContent = `Mancano ${17 - clean.length} caratteri.`;
+        } else {
+          el.vinCounter.className = 'vin-counter valid';
+          el.vinMsg.className = 'vin-msg ok';
+          el.vinMsg.textContent = 'Formato ISO 3779 valido. Premi Decodifica.';
+        }
+      }
+
+      function decodeVin(vin) {
+        const wmi = vin.slice(0, 3);
+        const pos78 = vin.slice(6, 8);
+        const altPos = vin.slice(5, 7);
+        const yearChar = vin.charAt(9);
+        const wmiInfo = WMI_MAP[wmi] || null;
+        const year = YEAR_MAP[yearChar] || null;
+
+        const isNissan = ['SJN', 'JN1', 'VSK', 'VNV'].includes(wmi);
+        const isVss = ['VSS', 'VSX'].includes(wmi);
+        const isVw = ['WVW', 'WVG', 'WV1', 'WV2', '3VW'].includes(wmi);
+
+        let candidates = [];
+        MODELS.forEach(m => {
+          if (isNissan && m.brand !== 'Nissan') return;
+          if (isVss && m.brand !== 'Seat' && m.brand !== 'Cupra') return;
+          if (isVw && m.brand !== 'Volkswagen') return;
+          m.gens.forEach(g => {
+            if (g.vinCodes.includes(pos78) || (isNissan && g.vinCodes.includes(altPos))) {
+              candidates.push({ brand: m.brand, model: m.name, gen: g.code, label: g.label, note: g.note });
+            }
+          });
+        });
+
+        const sampleHint = SAMPLE_VIN_META[vin] || null;
+        let selected = null;
+        if (sampleHint) {
+          selected = candidates.find(c => c.brand === sampleHint.brand && c.model === sampleHint.model && c.gen === sampleHint.gen) || null;
+        }
+        if (!selected && candidates.length > 0) selected = candidates[0];
+
+        return { vin, wmi, wmiLabel: wmiInfo ? wmiInfo.label : 'WMI non in elenco', pos78, year, selected, candidates, hintVariant: sampleHint ? sampleHint.variant : null };
+      }
+
+      function renderVinResult(res) {
+        if (!res) {
+          el.vinResultWrap.hidden = true;
+          el.vinResultWrap.innerHTML = '';
+          return;
+        }
+        const bSlug = res.selected ? slug(res.selected.brand) : 'warn';
+        const disambig = res.candidates.length > 1 ? `
+          <div class="disambig-row">
+            <strong>Prefisso condiviso (${res.wmi}/${res.pos78}):</strong>
+            ${res.candidates.map(c => {
+              const active = res.selected && c.brand === res.selected.brand && c.model === res.selected.model && c.gen === res.selected.gen;
+              return `<button type="button" class="disambig-btn ${active ? 'active' : ''}" data-pick="${c.brand}|${c.model}|${c.gen}">${brandShort(c.brand)} ${c.model} (${c.gen})</button>`;
+            }).join('')}
+          </div>
+        ` : '';
+
+        el.vinResultWrap.hidden = false;
+        el.vinResultWrap.innerHTML = `
+          <div class="vin-result-box ${bSlug}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <div>
+                ${res.selected ? `<span class="badge badge-${bSlug}">${res.selected.brand}</span> <strong style="margin-left:4px;">${res.selected.model} (${res.selected.gen})</strong>` : `<strong>Modello non riconosciuto</strong>`}
+                ${res.hintVariant ? `<span class="badge badge-neutral" style="margin-left:4px;">${res.hintVariant}</span>` : ''}
+              </div>
+              <span class="oem-code" style="font-size:11.5px;">${res.vin}</span>
+            </div>
+            <div class="vin-meta-row">
+              <div class="vin-meta"><span>WMI (1–3)</span><strong>${res.wmi}</strong></div>
+              <div class="vin-meta"><span>Cod. (7–8)</span><strong>${res.pos78}</strong></div>
+              <div class="vin-meta"><span>Anno (10)</span><strong>${res.year || 'N/D'}</strong></div>
+              <div class="vin-meta"><span>Origine</span><strong>${res.wmiLabel.split('(')[0].trim()}</strong></div>
+            </div>
+            ${disambig}
+            ${res.selected ? `<div style="margin-top:8px;font-size:11.5px;color:var(--ink-2);"><strong>Nota tecnica:</strong> ${res.selected.note}</div>` : ''}
+          </div>
+        `;
+
+        el.vinResultWrap.querySelectorAll('[data-pick]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const [b, m, g] = btn.dataset.pick.split('|');
+            const chosen = res.candidates.find(c => c.brand === b && c.model === m && c.gen === g);
+            if (!chosen) return;
+            res.selected = chosen;
+            renderVinResult(res);
+            applyVinFilter(chosen);
+          });
+        });
+      }
+
+      function applyVinFilter(sel) {
+        if (!sel) return;
+        state.brand = sel.brand;
+        state.modelKey = makeModelKey(sel.brand, sel.model);
+        state.gen = sel.gen;
+        state.variant = 'Tutti';
+        state.typeFilter = 'Tutti';
+        syncControls();
+        render();
+      }
+
+      function runVin(val) {
+        if (typeof val === 'string') {
+          el.vinInput.value = sanitizeVin(val);
+          updateVinCounter();
+        }
+        const vin = sanitizeVin(el.vinInput.value);
+        if (vin.length !== 17 || /[IOQ]/.test(vin)) {
+          updateVinCounter();
+          renderVinResult(null);
+          return;
+        }
+        const res = decodeVin(vin);
+        state.activeVin = res;
+        renderVinResult(res);
+        if (res.selected) applyVinFilter(res.selected);
+      }
+
+      // Tabs
+      function switchMode(mode) {
+        state.mode = mode;
+        const isVeh = mode === 'vehicle';
+        el.tabVehicle.classList.toggle('active', isVeh);
+        el.tabVehicle.setAttribute('aria-selected', String(isVeh));
+        el.tabVin.classList.toggle('active', !isVeh);
+        el.tabVin.setAttribute('aria-selected', String(!isVeh));
+        el.paneVehicle.hidden = !isVeh;
+        el.paneVin.hidden = isVeh;
+      }
+
+      // Bindings
+      el.tabVehicle.addEventListener('click', () => switchMode('vehicle'));
+      el.tabVin.addEventListener('click', () => switchMode('vin'));
+
+      el.brandSelect.addEventListener('change', () => {
+        state.brand = el.brandSelect.value;
+        state.modelKey = 'Tutti';
+        state.gen = 'Tutti';
+        state.variant = 'Tutti';
+        syncControls();
+        render();
+      });
+
+      el.modelSelect.addEventListener('change', () => {
+        state.modelKey = el.modelSelect.value;
+        state.gen = 'Tutti';
+        state.variant = 'Tutti';
+        syncControls();
+        render();
+      });
+
+      el.genSelect.addEventListener('change', () => {
+        state.gen = el.genSelect.value;
+        state.variant = 'Tutti';
+        populateVariants();
+        updateVehicleNote();
+        render();
+      });
+
+      el.variantSelect.addEventListener('change', () => {
+        state.variant = el.variantSelect.value;
+        render();
+      });
+
+      el.typeFilterSelect.addEventListener('change', () => {
+        state.typeFilter = el.typeFilterSelect.value;
+        render();
+      });
+
+      el.resetVehicleBtn.addEventListener('click', resetAll);
+
+      el.codeInput.addEventListener('input', () => {
+        state.keyword = el.codeInput.value;
+        render();
+      });
+      el.codeClearBtn.addEventListener('click', () => {
+        el.codeInput.value = '';
+        state.keyword = '';
+        render();
+      });
+
+      el.vinInput.addEventListener('input', updateVinCounter);
+      el.vinForm.addEventListener('submit', e => {
+        e.preventDefault();
+        runVin();
+      });
+      el.vinClearBtn.addEventListener('click', () => {
+        el.vinInput.value = '';
+        state.activeVin = null;
+        updateVinCounter();
+        renderVinResult(null);
+      });
+      document.querySelectorAll('.sample-chip').forEach(ch => {
+        ch.addEventListener('click', () => runVin(ch.dataset.vin));
+      });
+
+      el.viewTableBtn.addEventListener('click', () => {
+        state.view = 'table';
+        el.viewTableBtn.classList.add('active');
+        el.viewCardsBtn.classList.remove('active');
+        render();
+      });
+      el.viewCardsBtn.addEventListener('click', () => {
+        state.view = 'cards';
+        el.viewCardsBtn.classList.add('active');
+        el.viewTableBtn.classList.remove('active');
+        render();
+      });
+
+      el.closeModalBtn.addEventListener('click', closeModal);
+      el.modalCloseFoot.addEventListener('click', closeModal);
+      el.overlay.addEventListener('click', closeModal);
+      el.modalCopyBtn.addEventListener('click', () => {
+        if (currentModalCode) copyText(currentModalCode, el.modalCopyBtn);
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeModal();
+      });
+
+      // Theme toggle (default: Dark Mode)
+      const themeToggleBtn = document.getElementById('themeToggleBtn');
+      const themeIcon = document.getElementById('themeIcon');
+      const themeLabel = document.getElementById('themeLabel');
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+          const isLight = document.body.classList.toggle('light');
+          themeIcon.textContent = isLight ? '🌙' : '☀️';
+          themeLabel.textContent = isLight ? 'Scuro' : 'Chiaro';
+        });
+      }
+
+      // Init
+      syncControls();
+      updateVinCounter();
+      render();
+    })();
+  </script>
+</body>
+</html>
